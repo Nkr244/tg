@@ -281,31 +281,6 @@
     "status": "queued"
   },
   {
-    "key": "1875fc53d63734cd9f8d5cca2ba7581eb7643e9f165a4ccf4a84b5d408fea386",
-    "channelId": "free-games",
-    "offer": {
-      "id": "gamerpower:3863",
-      "title": "Lonely in the Winter (itch.io) Giveaway",
-      "description": "Claim Lonely in the Winter for free via itch.io! Lonely in the Winter is a small 2d rpg game with casual gameplay.",
-      "category": "game",
-      "platforms": [
-        "PC",
-        "Itch.io",
-        "DRM-Free"
-      ],
-      "currentPrice": "0",
-      "url": "https://www.gamerpower.com/lonely-in-the-winter-itch-io-giveaway",
-      "imageUrl": "https://www.gamerpower.com/offers/1b/6b0a113ba497d.jpg",
-      "startsAt": "2026-11-27T18:24:43.000Z",
-      "endsAt": "2026-12-06T00:00:00.000Z",
-      "source": "GamerPower",
-      "sourceUrl": "https://www.gamerpower.com/lonely-in-the-winter-itch-io-giveaway",
-      "fetchedAt": "2026-11-28T00:00:18.824Z"
-    },
-    "queuedAt": "2026-11-28T00:00:18.824Z",
-    "status": "sending"
-  },
-  {
     "key": "99b3a362554d61dbe9592d4f057be7681e68310c3dbb4b34a81fe334eb110215",
     "channelId": "free-games",
     "offer": {

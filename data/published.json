@@ -194,5 +194,30 @@
     "messageId": 11,
     "sentAt": "2026-11-29T12:00:22.179Z",
     "shortsText": "Shorts: Ba Bị (itch.io)\nИсточник: https://www.gamerpower.com/n-a\nПрямая ссылка: https://www.gamerpower.com/n-a\nСрок по источнику: 2026-12-04; точное время проверьте на странице акции.\nПост: https://t.me/halyava_exe_hub/11\n\nПромпт для Gemini: Создай вертикальный ролик 9:16 длительностью около 10 секунд в стиле ретро-терминала Халява.exe. Используй только собственную пиксельную графику, фон #0B0E13, акценты #39FF88 и #FFCC00, текст #F5F5F5. Без чужого геймплея, логотипов игр, платной музыки и резких вспышек. Чёткий крупный текст для телефона. Не добавляй фактов, которых нет ниже.\n0–3 с: крупно «Ba Bị (itch.io)».\n3–7 с: «можно забрать бесплатно».\n7–10 с: «Ссылка в канале · Запусти халяву».\nРусская озвучка: «Ba Bị (itch.io): можно забрать бесплатно. Ссылка — в Халява.exe.»\nЭкранный текст: «Ba Bị (itch.io)» / «можно забрать бесплатно» / «Халява.exe».\nЗаголовок: Ba Bị (itch.io) — можно забрать бесплатно | Халява.exe\nОписание: можно забрать бесплатно. Условия и ссылка: https://t.me/halyava_exe_hub/11. Срок по источнику: 2026-12-04; точное время проверьте на странице акции.\n#ХаляваExe #Бесплатно #Игры #Программы"
+  },
+  {
+    "key": "1875fc53d63734cd9f8d5cca2ba7581eb7643e9f165a4ccf4a84b5d408fea386",
+    "channelId": "free-games",
+    "offer": {
+      "id": "gamerpower:3863",
+      "title": "Lonely in the Winter (itch.io) Giveaway",
+      "description": "Claim Lonely in the Winter for free via itch.io! Lonely in the Winter is a small 2d rpg game with casual gameplay.",
+      "category": "game",
+      "platforms": [
+        "PC",
+        "Itch.io",
+        "DRM-Free"
+      ],
+      "currentPrice": "0",
+      "url": "https://www.gamerpower.com/lonely-in-the-winter-itch-io-giveaway",
+      "imageUrl": "https://www.gamerpower.com/offers/1b/6b0a113ba497d.jpg",
+      "startsAt": "2026-11-27T18:24:43.000Z",
+      "endsAt": "2026-12-06T00:00:00.000Z",
+      "source": "GamerPower",
+      "sourceUrl": "https://www.gamerpower.com/lonely-in-the-winter-itch-io-giveaway",
+      "fetchedAt": "2026-11-28T00:00:18.824Z"
+    },
+    "messageId": 12,
+    "sentAt": "2026-11-29T18:00:21.904Z"
   }
 ]
