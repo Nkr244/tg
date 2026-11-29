@@ -306,30 +306,6 @@
     "status": "queued"
   },
   {
-    "key": "34a9559654e260aff227d511f101ebf5dab3183cd770279be465ace356e5d1b5",
-    "channelId": "free-games",
-    "offer": {
-      "id": "gamerpower:3862",
-      "title": "Ba Bị (itch.io) Giveaway",
-      "description": "Download Ba Bị for free on itch.io! Ba Bị 3D is a puzzle game based on Vietnamese folklore.",
-      "category": "game",
-      "platforms": [
-        "PC",
-        "Itch.io"
-      ],
-      "currentPrice": "0",
-      "url": "https://www.gamerpower.com/n-a",
-      "imageUrl": "https://www.gamerpower.com/offers/1b/6b0a1024d09c7.jpg",
-      "startsAt": "2026-11-27T18:20:04.000Z",
-      "endsAt": "2026-12-04T00:00:00.000Z",
-      "source": "GamerPower",
-      "sourceUrl": "https://www.gamerpower.com/n-a",
-      "fetchedAt": "2026-11-28T00:00:18.824Z"
-    },
-    "queuedAt": "2026-11-28T00:00:18.824Z",
-    "status": "sending"
-  },
-  {
     "key": "99b3a362554d61dbe9592d4f057be7681e68310c3dbb4b34a81fe334eb110215",
     "channelId": "free-games",
     "offer": {
