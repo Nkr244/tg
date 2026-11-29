@@ -303,5 +303,30 @@
     },
     "queuedAt": "2026-11-28T00:00:18.824Z",
     "status": "queued"
+  },
+  {
+    "key": "a786b4b2d395fe346630ea7b4c8f93c539b0bd48a65b09286df02594b1c522a9",
+    "channelId": "free-games",
+    "offer": {
+      "id": "gamerpower:3865",
+      "title": "OUTBREAK BREAKER (itch.io) Giveaway",
+      "description": "Claim OUTBREAK BREAKER for free via itch.io! OUTBREAK BREAKER is a 3D action survival game.",
+      "category": "game",
+      "platforms": [
+        "PC",
+        "Itch.io",
+        "DRM-Free"
+      ],
+      "currentPrice": "0",
+      "url": "https://www.gamerpower.com/outbreak-breaker-itch-io-giveaway",
+      "imageUrl": "https://www.gamerpower.com/offers/1b/6b0c6dc1bd9f4.jpg",
+      "startsAt": "2026-11-29T13:24:01.000Z",
+      "endsAt": "2026-12-02T00:00:00.000Z",
+      "source": "GamerPower",
+      "sourceUrl": "https://www.gamerpower.com/outbreak-breaker-itch-io-giveaway",
+      "fetchedAt": "2026-11-29T21:00:17.169Z"
+    },
+    "queuedAt": "2026-11-29T21:00:17.169Z",
+    "status": "queued"
   }
 ]
