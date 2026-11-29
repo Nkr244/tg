@@ -1,29 +1,5 @@
 [
   {
-    "key": "5e4bc10443a4c61ae242e3be5bf30f1ed6974a2a6538031d0e3066d95f5d4566",
-    "channelId": "free-games",
-    "offer": {
-      "id": "gamerpower:3858",
-      "title": "A Tiny Sticker Tale (Mobile) Giveaway",
-      "description": "A Tiny Sticker Tale (Mobile version) is free until December 3 on the Epic Games Store App for iPhone, iPad, and Android.\r\n\r\nNote: May not be available in all regions.",
-      "category": "game",
-      "platforms": [
-        "Android",
-        "iOS"
-      ],
-      "currentPrice": "0",
-      "url": "https://www.gamerpower.com/a-tiny-sticker-tale-mobile-giveaway",
-      "imageUrl": "https://www.gamerpower.com/offers/1b/6b085c2f77be3.jpg",
-      "startsAt": "2026-11-26T11:19:59.000Z",
-      "endsAt": "2026-12-03T00:00:00.000Z",
-      "source": "GamerPower",
-      "sourceUrl": "https://www.gamerpower.com/a-tiny-sticker-tale-mobile-giveaway",
-      "fetchedAt": "2026-11-27T10:48:28.582Z"
-    },
-    "queuedAt": "2026-11-27T10:48:28.582Z",
-    "status": "sending"
-  },
-  {
     "key": "b4c24fc3e25dde10e66ba2d6508df2ce18f8b67201615ad0cb821df88ff2063c",
     "channelId": "free-games",
     "offer": {

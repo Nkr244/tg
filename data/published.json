@@ -144,5 +144,30 @@
     },
     "messageId": 9,
     "sentAt": "2026-11-28T15:00:23.776Z"
+  },
+  {
+    "key": "5e4bc10443a4c61ae242e3be5bf30f1ed6974a2a6538031d0e3066d95f5d4566",
+    "channelId": "free-games",
+    "offer": {
+      "id": "gamerpower:3858",
+      "title": "A Tiny Sticker Tale (Mobile) Giveaway",
+      "description": "A Tiny Sticker Tale (Mobile version) is free until December 3 on the Epic Games Store App for iPhone, iPad, and Android.\r\n\r\nNote: May not be available in all regions.",
+      "category": "game",
+      "platforms": [
+        "Android",
+        "iOS"
+      ],
+      "currentPrice": "0",
+      "url": "https://www.gamerpower.com/a-tiny-sticker-tale-mobile-giveaway",
+      "imageUrl": "https://www.gamerpower.com/offers/1b/6b085c2f77be3.jpg",
+      "startsAt": "2026-11-26T11:19:59.000Z",
+      "endsAt": "2026-12-03T00:00:00.000Z",
+      "source": "GamerPower",
+      "sourceUrl": "https://www.gamerpower.com/a-tiny-sticker-tale-mobile-giveaway",
+      "fetchedAt": "2026-11-27T10:48:28.582Z"
+    },
+    "messageId": 10,
+    "sentAt": "2026-11-29T06:00:21.298Z",
+    "shortsText": "Shorts: A Tiny Sticker Tale\nИсточник: https://www.gamerpower.com/a-tiny-sticker-tale-mobile-giveaway\nПрямая ссылка: https://www.gamerpower.com/a-tiny-sticker-tale-mobile-giveaway\nСрок по источнику: 2026-12-03; точное время проверьте на странице акции.\nПост: https://t.me/halyava_exe_hub/10\n\nПромпт для Gemini: Создай вертикальный ролик 9:16 длительностью около 10 секунд в стиле ретро-терминала Халява.exe. Используй только собственную пиксельную графику, фон #0B0E13, акценты #39FF88 и #FFCC00, текст #F5F5F5. Без чужого геймплея, логотипов игр, платной музыки и резких вспышек. Чёткий крупный текст для телефона. Не добавляй фактов, которых нет ниже.\n0–3 с: крупно «A Tiny Sticker Tale».\n3–7 с: «можно забрать бесплатно».\n7–10 с: «Ссылка в канале · Запусти халяву».\nРусская озвучка: «A Tiny Sticker Tale: можно забрать бесплатно. Ссылка — в Халява.exe.»\nЭкранный текст: «A Tiny Sticker Tale» / «можно забрать бесплатно» / «Халява.exe».\nЗаголовок: A Tiny Sticker Tale — можно забрать бесплатно | Халява.exe\nОписание: можно забрать бесплатно. Условия и ссылка: https://t.me/halyava_exe_hub/10. Срок по источнику: 2026-12-03; точное время проверьте на странице акции.\n#ХаляваExe #Бесплатно #Игры #Программы"
   }
 ]
