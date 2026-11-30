@@ -270,5 +270,28 @@
     "messageId": 14,
     "sentAt": "2026-11-30T09:00:31.054Z",
     "shortsText": "Shorts: Rulebound (itch.io)\nИсточник: https://www.gamerpower.com/rulebound-itch-io-giveaway\nПрямая ссылка: https://www.gamerpower.com/rulebound-itch-io-giveaway\nСрок по источнику: 2026-12-31; точное время проверьте на странице акции.\nПост: https://t.me/halyava_exe_hub/14\n\nПромпт для Gemini: Создай вертикальный ролик 9:16 длительностью около 10 секунд в стиле ретро-терминала Халява.exe. Используй только собственную пиксельную графику, фон #0B0E13, акценты #39FF88 и #FFCC00, текст #F5F5F5. Без чужого геймплея, логотипов игр, платной музыки и резких вспышек. Чёткий крупный текст для телефона. Не добавляй фактов, которых нет ниже.\n0–3 с: крупно «Rulebound (itch.io)».\n3–7 с: «можно забрать бесплатно».\n7–10 с: «Ссылка в канале · Запусти халяву».\nРусская озвучка: «Rulebound (itch.io): можно забрать бесплатно. Ссылка — в Халява.exe.»\nЭкранный текст: «Rulebound (itch.io)» / «можно забрать бесплатно» / «Халява.exe».\nЗаголовок: Rulebound (itch.io) — можно забрать бесплатно | Халява.exe\nОписание: можно забрать бесплатно. Условия и ссылка: https://t.me/halyava_exe_hub/14. Срок по источнику: 2026-12-31; точное время проверьте на странице акции.\n#ХаляваExe #Бесплатно #Игры #Программы"
+  },
+  {
+    "key": "b4c24fc3e25dde10e66ba2d6508df2ce18f8b67201615ad0cb821df88ff2063c",
+    "channelId": "free-games",
+    "offer": {
+      "id": "gamerpower:3346",
+      "title": "My Darkest Witch (IndieGala) Giveaway",
+      "description": "Score My Darkest Witch for free on IndieGala! My Darkest Witch is a 2d survival arena game with endless waves of enemies.",
+      "category": "game",
+      "platforms": [
+        "PC",
+        "DRM-Free"
+      ],
+      "currentPrice": "0",
+      "url": "https://www.gamerpower.com/my-darkest-witch-pc-giveaway",
+      "imageUrl": "https://www.gamerpower.com/offers/1b/69061997da81d.jpg",
+      "startsAt": "2026-10-30T13:33:46.000Z",
+      "source": "GamerPower",
+      "sourceUrl": "https://www.gamerpower.com/my-darkest-witch-pc-giveaway",
+      "fetchedAt": "2026-11-27T10:48:28.582Z"
+    },
+    "messageId": 15,
+    "sentAt": "2026-11-30T15:00:36.396Z"
   }
 ]

@@ -1,28 +1,5 @@
 [
   {
-    "key": "b4c24fc3e25dde10e66ba2d6508df2ce18f8b67201615ad0cb821df88ff2063c",
-    "channelId": "free-games",
-    "offer": {
-      "id": "gamerpower:3346",
-      "title": "My Darkest Witch (IndieGala) Giveaway",
-      "description": "Score My Darkest Witch for free on IndieGala! My Darkest Witch is a 2d survival arena game with endless waves of enemies.",
-      "category": "game",
-      "platforms": [
-        "PC",
-        "DRM-Free"
-      ],
-      "currentPrice": "0",
-      "url": "https://www.gamerpower.com/my-darkest-witch-pc-giveaway",
-      "imageUrl": "https://www.gamerpower.com/offers/1b/69061997da81d.jpg",
-      "startsAt": "2026-10-30T13:33:46.000Z",
-      "source": "GamerPower",
-      "sourceUrl": "https://www.gamerpower.com/my-darkest-witch-pc-giveaway",
-      "fetchedAt": "2026-11-27T10:48:28.582Z"
-    },
-    "queuedAt": "2026-11-27T10:48:28.582Z",
-    "status": "sending"
-  },
-  {
     "key": "c9718574aa1a392aa084af46304eb262be60011bc14e18b5aafcf652342d92f6",
     "channelId": "free-games",
     "offer": {
