@@ -1,28 +1,5 @@
 [
   {
-    "key": "75bfb3f4e71ba01f594b9fe390f344cb067e04302dc0a2a077a27cec7a69d3db",
-    "channelId": "free-games",
-    "offer": {
-      "id": "gamerpower:3331",
-      "title": "Last Room (IndieGala) Giveaway",
-      "description": "Dive into a world of puzzles today! Download Last Room for free on IndieGala! Last Room is a 3d puzzle game with interactive environments, medieval mysteries and secret levels.",
-      "category": "game",
-      "platforms": [
-        "PC",
-        "DRM-Free"
-      ],
-      "currentPrice": "0",
-      "url": "https://www.gamerpower.com/last-room-pc-giveaway",
-      "imageUrl": "https://www.gamerpower.com/offers/1b/68f91bd81c328.jpg",
-      "startsAt": "2026-10-19T11:58:10.000Z",
-      "source": "GamerPower",
-      "sourceUrl": "https://www.gamerpower.com/last-room-pc-giveaway",
-      "fetchedAt": "2026-11-27T10:48:28.582Z"
-    },
-    "queuedAt": "2026-11-27T10:48:28.582Z",
-    "status": "sending"
-  },
-  {
     "key": "8ed07aeebc432658da64e1935f13b976ebf5851dbe68b6548021c71784ef2d66",
     "channelId": "free-games",
     "offer": {
