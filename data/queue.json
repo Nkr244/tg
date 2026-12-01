@@ -1,28 +1,5 @@
 [
   {
-    "key": "c9718574aa1a392aa084af46304eb262be60011bc14e18b5aafcf652342d92f6",
-    "channelId": "free-games",
-    "offer": {
-      "id": "gamerpower:3340",
-      "title": "ANCIENT EVIL (IndieGala) Giveaway",
-      "description": "Download ANCIENT EVIL for free via IndieGala! Ancient Evil is a 2d tactical RPG with puzzle elements. Don´t miss it!",
-      "category": "game",
-      "platforms": [
-        "PC",
-        "DRM-Free"
-      ],
-      "currentPrice": "0",
-      "url": "https://www.gamerpower.com/ancient-evil-pc-giveaway",
-      "imageUrl": "https://www.gamerpower.com/offers/1b/69024dade7c16.jpg",
-      "startsAt": "2026-10-26T11:04:23.000Z",
-      "source": "GamerPower",
-      "sourceUrl": "https://www.gamerpower.com/ancient-evil-pc-giveaway",
-      "fetchedAt": "2026-11-27T10:48:28.582Z"
-    },
-    "queuedAt": "2026-11-27T10:48:28.582Z",
-    "status": "sending"
-  },
-  {
     "key": "75bfb3f4e71ba01f594b9fe390f344cb067e04302dc0a2a077a27cec7a69d3db",
     "channelId": "free-games",
     "offer": {

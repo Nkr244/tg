@@ -293,5 +293,29 @@
     },
     "messageId": 15,
     "sentAt": "2026-11-30T15:00:36.396Z"
+  },
+  {
+    "key": "c9718574aa1a392aa084af46304eb262be60011bc14e18b5aafcf652342d92f6",
+    "channelId": "free-games",
+    "offer": {
+      "id": "gamerpower:3340",
+      "title": "ANCIENT EVIL (IndieGala) Giveaway",
+      "description": "Download ANCIENT EVIL for free via IndieGala! Ancient Evil is a 2d tactical RPG with puzzle elements. Don´t miss it!",
+      "category": "game",
+      "platforms": [
+        "PC",
+        "DRM-Free"
+      ],
+      "currentPrice": "0",
+      "url": "https://www.gamerpower.com/ancient-evil-pc-giveaway",
+      "imageUrl": "https://www.gamerpower.com/offers/1b/69024dade7c16.jpg",
+      "startsAt": "2026-10-26T11:04:23.000Z",
+      "source": "GamerPower",
+      "sourceUrl": "https://www.gamerpower.com/ancient-evil-pc-giveaway",
+      "fetchedAt": "2026-11-27T10:48:28.582Z"
+    },
+    "messageId": 16,
+    "sentAt": "2026-12-01T06:00:25.772Z",
+    "shortsText": "Shorts: ANCIENT EVIL (IndieGala)\nИсточник: https://www.gamerpower.com/ancient-evil-pc-giveaway\nПрямая ссылка: https://www.gamerpower.com/ancient-evil-pc-giveaway\nСрок окончания не указан.\nПост: https://t.me/halyava_exe_hub/16\n\nПромпт для Gemini: Создай вертикальный ролик 9:16 длительностью около 10 секунд в стиле ретро-терминала Халява.exe. Используй только собственную пиксельную графику, фон #0B0E13, акценты #39FF88 и #FFCC00, текст #F5F5F5. Без чужого геймплея, логотипов игр, платной музыки и резких вспышек. Чёткий крупный текст для телефона. Не добавляй фактов, которых нет ниже.\n0–3 с: крупно «ANCIENT EVIL (IndieGala)».\n3–7 с: «можно забрать бесплатно».\n7–10 с: «Ссылка в канале · Запусти халяву».\nРусская озвучка: «ANCIENT EVIL (IndieGala): можно забрать бесплатно. Ссылка — в Халява.exe.»\nЭкранный текст: «ANCIENT EVIL (IndieGala)» / «можно забрать бесплатно» / «Халява.exe».\nЗаголовок: ANCIENT EVIL (IndieGala) — можно забрать бесплатно | Халява.exe\nОписание: можно забрать бесплатно. Условия и ссылка: https://t.me/halyava_exe_hub/16. Срок окончания не указан.\n#ХаляваExe #Бесплатно #Игры #Программы"
   }
 ]
