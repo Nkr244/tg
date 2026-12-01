@@ -341,5 +341,28 @@
     "messageId": 17,
     "sentAt": "2026-12-01T09:00:30.764Z",
     "shortsText": "Shorts: Last Room (IndieGala)\nИсточник: https://www.gamerpower.com/last-room-pc-giveaway\nПрямая ссылка: https://www.gamerpower.com/last-room-pc-giveaway\nСрок окончания не указан.\nПост: https://t.me/halyava_exe_hub/17\n\nПромпт для Gemini: Создай вертикальный ролик 9:16 длительностью около 10 секунд в стиле ретро-терминала Халява.exe. Используй только собственную пиксельную графику, фон #0B0E13, акценты #39FF88 и #FFCC00, текст #F5F5F5. Без чужого геймплея, логотипов игр, платной музыки и резких вспышек. Чёткий крупный текст для телефона. Не добавляй фактов, которых нет ниже.\n0–3 с: крупно «Last Room (IndieGala)».\n3–7 с: «можно забрать бесплатно».\n7–10 с: «Ссылка в канале · Запусти халяву».\nРусская озвучка: «Last Room (IndieGala): можно забрать бесплатно. Ссылка — в Халява.exe.»\nЭкранный текст: «Last Room (IndieGala)» / «можно забрать бесплатно» / «Халява.exe».\nЗаголовок: Last Room (IndieGala) — можно забрать бесплатно | Халява.exe\nОписание: можно забрать бесплатно. Условия и ссылка: https://t.me/halyava_exe_hub/17. Срок окончания не указан.\n#ХаляваExe #Бесплатно #Игры #Программы"
+  },
+  {
+    "key": "8ed07aeebc432658da64e1935f13b976ebf5851dbe68b6548021c71784ef2d66",
+    "channelId": "free-games",
+    "offer": {
+      "id": "gamerpower:3328",
+      "title": "Best Plumber (IndieGala) Giveaway",
+      "description": "Ever dreamed of being a plumber? Probably not... but now’s your chance! Grab Best Plumber for free on IndieGala and step into the boots of a young plumber!",
+      "category": "game",
+      "platforms": [
+        "PC",
+        "DRM-Free"
+      ],
+      "currentPrice": "0",
+      "url": "https://www.gamerpower.com/best-plumber-pc-giveaway",
+      "imageUrl": "https://www.gamerpower.com/offers/1b/68f40b259de93.jpg",
+      "startsAt": "2026-09-25T13:41:01.000Z",
+      "source": "GamerPower",
+      "sourceUrl": "https://www.gamerpower.com/best-plumber-pc-giveaway",
+      "fetchedAt": "2026-11-27T10:48:28.582Z"
+    },
+    "messageId": 18,
+    "sentAt": "2026-12-01T15:00:24.253Z"
   }
 ]
