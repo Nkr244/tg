@@ -1,4 +1,5 @@
 import { test, expect } from '@playwright/test';
+const basePath = process.env.NUXT_APP_BASE_URL || '/';
 
 async function prepareScreenshot(page: import('@playwright/test').Page) {
   await page.locator('img[loading="lazy"]').evaluateAll(async (images) => {
@@ -24,16 +25,16 @@ test('home, search and publication navigation', async ({ page }, testInfo) => {
       errors.push(`${response.status()} ${response.url()}`);
   });
   const catalog = (await (
-    await page.request.get('/catalog.json')
+    await page.request.get(`${basePath}catalog.json`)
   ).json()) as Array<{ title: string; messageId: number }>;
   const first = catalog[0]!;
-  await page.goto('/');
+  await page.goto(basePath);
   await expect(page.getByRole('heading', { level: 1 })).toContainText(
     'Зачем платить',
   );
   await expect(page.locator('meta[name="robots"]')).toHaveAttribute(
     'content',
-    'noindex,nofollow',
+    process.env.SITE_INDEXABLE === 'true' ? 'index,follow' : 'noindex,nofollow',
   );
   await expect(page.locator('#catalog .offer-card')).toHaveCount(
     catalog.length,
@@ -69,7 +70,7 @@ test('home, search and publication navigation', async ({ page }, testInfo) => {
 });
 
 test('empty search state is useful', async ({ page }) => {
-  await page.goto('/?q=term-that-has-no-results');
+  await page.goto(`${basePath}?q=term-that-has-no-results`);
   await expect(page.locator('#catalog .offer-card')).toHaveCount(0);
   await expect(
     page.getByRole('heading', { name: 'Ничего не найдено' }),
@@ -82,7 +83,7 @@ test('required viewport widths have no horizontal overflow', async ({
   if (testInfo.project.name !== 'desktop') return;
   for (const width of [320, 375, 425, 768, 1024, 1440, 1920]) {
     await page.setViewportSize({ width, height: 900 });
-    await page.goto('/');
+    await page.goto(basePath);
     expect(
       await page.evaluate(
         () => document.documentElement.scrollWidth <= innerWidth,
@@ -94,12 +95,12 @@ test('required viewport widths have no horizontal overflow', async ({
 });
 
 test('404 and mobile menu', async ({ page }, testInfo) => {
-  await page.goto('/does-not-exist/');
+  await page.goto(`${basePath}does-not-exist/`);
   await expect(page.getByRole('heading', { level: 1 })).toContainText(
     'Похоже, здесь пусто',
   );
   if (testInfo.project.name === 'mobile') {
-    await page.goto('/');
+    await page.goto(basePath);
     await page.waitForLoadState('networkidle');
     const menu = page.getByRole('button', { name: 'Открыть меню' });
     await menu.click();

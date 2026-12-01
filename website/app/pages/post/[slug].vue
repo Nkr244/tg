@@ -9,6 +9,7 @@ if (!offer)
     statusMessage: 'Публикация не найдена',
   });
 const status = computed(() => statusOf(offer));
+const assetUrl = useSiteAssetUrl();
 const current = computed(() => isCurrent(offer));
 const copied = ref(false);
 async function copyLink() {
@@ -89,7 +90,7 @@ useHead({
       <div>
         <img
           class="detail-cover"
-          :src="offer.cover"
+          :src="assetUrl(offer.cover)"
           :alt="`Фирменная обложка: ${offer.title}`"
           width="1200"
           height="675"

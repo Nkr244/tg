@@ -3,6 +3,7 @@ import type { PublicOffer } from '../types/catalog';
 import { dateRu, isPermanent, statusOf } from '../utils/catalog';
 const { offer } = defineProps<{ offer: PublicOffer }>();
 const status = computed(() => statusOf(offer));
+const assetUrl = useSiteAssetUrl();
 </script>
 <template>
   <article
@@ -17,7 +18,7 @@ const status = computed(() => statusOf(offer));
       :to="`/post/${offer.slug}/`"
       :aria-label="`Подробнее: ${offer.title}`"
       ><img
-        :src="offer.cover"
+        :src="assetUrl(offer.cover)"
         :alt="`Фирменная обложка: ${offer.title}`"
         loading="lazy"
         width="1200"

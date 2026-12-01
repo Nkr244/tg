@@ -9,7 +9,7 @@ export default defineConfig({
   },
   webServer: {
     command: 'node scripts/serve-static.mjs',
-    url: 'http://127.0.0.1:3000',
+    url: `http://127.0.0.1:3000${process.env.NUXT_APP_BASE_URL || '/'}`,
     reuseExistingServer: !process.env.CI,
     timeout: 120000,
   },

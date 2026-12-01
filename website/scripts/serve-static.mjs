@@ -3,6 +3,7 @@ import { readFile, stat } from 'node:fs/promises';
 import { extname, join, resolve, sep } from 'node:path';
 
 const root = resolve(import.meta.dirname, '../.output/public');
+const basePath = process.env.NUXT_APP_BASE_URL || '/';
 const mime = {
   '.html': 'text/html',
   '.js': 'text/javascript',
@@ -16,9 +17,11 @@ const mime = {
 };
 createServer(async (request, response) => {
   try {
-    const path = decodeURIComponent(
+    const requestPath = decodeURIComponent(
       new URL(request.url || '/', 'http://localhost').pathname,
     );
+    if (!requestPath.startsWith(basePath)) throw new Error('Invalid base path');
+    const path = `/${requestPath.slice(basePath.length)}`;
     let file = resolve(root, `.${path}`);
     if (file !== root && !file.startsWith(root + sep))
       throw new Error('Invalid path');
@@ -34,5 +37,5 @@ createServer(async (request, response) => {
     response.end(body);
   }
 }).listen(3000, '127.0.0.1', () =>
-  console.log('Static preview at http://127.0.0.1:3000'),
+  console.log(`Static preview at http://127.0.0.1:3000${basePath}`),
 );
