@@ -412,5 +412,27 @@
     "messageId": 20,
     "sentAt": "2026-12-02T09:00:35.409Z",
     "shortsText": "Shorts: Leaper (IndieGala)\nИсточник: https://www.gamerpower.com/leaper-pc-giveaway\nПрямая ссылка: https://www.gamerpower.com/leaper-pc-giveaway\nСрок окончания не указан.\nПост: https://t.me/halyava_exe_hub/20\n\nПромпт для Gemini: Создай вертикальный ролик 9:16 длительностью около 10 секунд в стиле ретро-терминала Халява.exe. Используй только собственную пиксельную графику, фон #0B0E13, акценты #39FF88 и #FFCC00, текст #F5F5F5. Без чужого геймплея, логотипов игр, платной музыки и резких вспышек. Чёткий крупный текст для телефона. Не добавляй фактов, которых нет ниже.\n0–3 с: крупно «Leaper (IndieGala)».\n3–7 с: «можно забрать бесплатно».\n7–10 с: «Ссылка в канале · Запусти халяву».\nРусская озвучка: «Leaper (IndieGala): можно забрать бесплатно. Ссылка — в Халява.exe.»\nЭкранный текст: «Leaper (IndieGala)» / «можно забрать бесплатно» / «Халява.exe».\nЗаголовок: Leaper (IndieGala) — можно забрать бесплатно | Халява.exe\nОписание: можно забрать бесплатно. Условия и ссылка: https://t.me/halyava_exe_hub/20. Срок окончания не указан.\n#ХаляваExe #Бесплатно #Игры #Программы"
+  },
+  {
+    "key": "12dcd39818af158c4fedd9702c84c665ffab2b0aff396d14e6970936d301a0ac",
+    "channelId": "free-games",
+    "offer": {
+      "id": "gamerpower:3446",
+      "title": "GigaBash (Stove) Giveaway",
+      "description": "Score GigaBash for free via Stove and claim your place as king among Titans! GigaBash is a multiplayer arena brawler with gigantic film-inspired kaiju and fully destructible environments.",
+      "category": "game",
+      "platforms": [
+        "PC"
+      ],
+      "currentPrice": "0",
+      "url": "https://www.gamerpower.com/gigabash-pc-giveaway",
+      "imageUrl": "https://www.gamerpower.com/offers/1b/69567c4ee0fa3.jpg",
+      "startsAt": "2026-01-01T08:53:18.000Z",
+      "source": "GamerPower",
+      "sourceUrl": "https://www.gamerpower.com/gigabash-pc-giveaway",
+      "fetchedAt": "2026-11-27T10:48:28.582Z"
+    },
+    "messageId": 21,
+    "sentAt": "2026-12-02T18:00:28.659Z"
   }
 ]

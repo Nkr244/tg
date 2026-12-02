@@ -1,27 +1,5 @@
 [
   {
-    "key": "12dcd39818af158c4fedd9702c84c665ffab2b0aff396d14e6970936d301a0ac",
-    "channelId": "free-games",
-    "offer": {
-      "id": "gamerpower:3446",
-      "title": "GigaBash (Stove) Giveaway",
-      "description": "Score GigaBash for free via Stove and claim your place as king among Titans! GigaBash is a multiplayer arena brawler with gigantic film-inspired kaiju and fully destructible environments.",
-      "category": "game",
-      "platforms": [
-        "PC"
-      ],
-      "currentPrice": "0",
-      "url": "https://www.gamerpower.com/gigabash-pc-giveaway",
-      "imageUrl": "https://www.gamerpower.com/offers/1b/69567c4ee0fa3.jpg",
-      "startsAt": "2026-01-01T08:53:18.000Z",
-      "source": "GamerPower",
-      "sourceUrl": "https://www.gamerpower.com/gigabash-pc-giveaway",
-      "fetchedAt": "2026-11-27T10:48:28.582Z"
-    },
-    "queuedAt": "2026-11-27T10:48:28.582Z",
-    "status": "sending"
-  },
-  {
     "key": "202f2610a55747aa1d9bdf2fd3c286cac2ac514754924c420dcba098a9797c9c",
     "channelId": "free-games",
     "offer": {
