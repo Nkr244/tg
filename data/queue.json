@@ -1,28 +1,5 @@
 [
   {
-    "key": "dc659fe11db629d61a3f6196cf314cc524dcfaedc3fca26d17898bcecd687dea",
-    "channelId": "free-games",
-    "offer": {
-      "id": "gamerpower:3316",
-      "title": "Leaper (IndieGala) Giveaway",
-      "description": "Time to put your reflexes to the test! Download Leaper for free on IndieGala! Leaper is a 2d side-scrolling platformer with colorful pixel graphics and precise jumping mechanics. Check it out!",
-      "category": "game",
-      "platforms": [
-        "PC",
-        "DRM-Free"
-      ],
-      "currentPrice": "0",
-      "url": "https://www.gamerpower.com/leaper-pc-giveaway",
-      "imageUrl": "https://www.gamerpower.com/offers/1b/68e6513c31514.jpg",
-      "startsAt": "2026-08-26T07:55:48.000Z",
-      "source": "GamerPower",
-      "sourceUrl": "https://www.gamerpower.com/leaper-pc-giveaway",
-      "fetchedAt": "2026-11-27T10:48:28.582Z"
-    },
-    "queuedAt": "2026-11-27T10:48:28.582Z",
-    "status": "sending"
-  },
-  {
     "key": "12dcd39818af158c4fedd9702c84c665ffab2b0aff396d14e6970936d301a0ac",
     "channelId": "free-games",
     "offer": {
