@@ -364,5 +364,29 @@
     },
     "messageId": 18,
     "sentAt": "2026-12-01T15:00:24.253Z"
+  },
+  {
+    "key": "0f35c2ba9b63c8accea115c3556d2f1c532a81f57ec9ed017e07c145c3464ce7",
+    "channelId": "free-games",
+    "offer": {
+      "id": "gamerpower:3324",
+      "title": "Battle Ram (IndieGala) Giveaway",
+      "description": "Become the battle lamb you were born to be! Battle Ram is free this week on IndieGala, download it now! Battle Ram is a 2d action-packed game with lambs and battling robots.",
+      "category": "game",
+      "platforms": [
+        "PC",
+        "DRM-Free"
+      ],
+      "currentPrice": "0",
+      "url": "https://www.gamerpower.com/battle-ram-pc-giveaway",
+      "imageUrl": "https://www.gamerpower.com/offers/1b/68efabd65f913.jpg",
+      "startsAt": "2026-09-02T09:51:31.000Z",
+      "source": "GamerPower",
+      "sourceUrl": "https://www.gamerpower.com/battle-ram-pc-giveaway",
+      "fetchedAt": "2026-11-27T10:48:28.582Z"
+    },
+    "messageId": 19,
+    "sentAt": "2026-12-02T06:00:27.038Z",
+    "shortsText": "Shorts: Battle Ram (IndieGala)\nИсточник: https://www.gamerpower.com/battle-ram-pc-giveaway\nПрямая ссылка: https://www.gamerpower.com/battle-ram-pc-giveaway\nСрок окончания не указан.\nПост: https://t.me/halyava_exe_hub/19\n\nПромпт для Gemini: Создай вертикальный ролик 9:16 длительностью около 10 секунд в стиле ретро-терминала Халява.exe. Используй только собственную пиксельную графику, фон #0B0E13, акценты #39FF88 и #FFCC00, текст #F5F5F5. Без чужого геймплея, логотипов игр, платной музыки и резких вспышек. Чёткий крупный текст для телефона. Не добавляй фактов, которых нет ниже.\n0–3 с: крупно «Battle Ram (IndieGala)».\n3–7 с: «можно забрать бесплатно».\n7–10 с: «Ссылка в канале · Запусти халяву».\nРусская озвучка: «Battle Ram (IndieGala): можно забрать бесплатно. Ссылка — в Халява.exe.»\nЭкранный текст: «Battle Ram (IndieGala)» / «можно забрать бесплатно» / «Халява.exe».\nЗаголовок: Battle Ram (IndieGala) — можно забрать бесплатно | Халява.exe\nОписание: можно забрать бесплатно. Условия и ссылка: https://t.me/halyava_exe_hub/19. Срок окончания не указан.\n#ХаляваExe #Бесплатно #Игры #Программы"
   }
 ]
