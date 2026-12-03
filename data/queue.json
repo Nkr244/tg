@@ -1,29 +1,5 @@
 [
   {
-    "key": "6852a5a1e16644a51c0f48713fb237c768eae6c8bbc6f7a62582b1660247c075",
-    "channelId": "free-games",
-    "offer": {
-      "id": "gamerpower:2204",
-      "title": "Dual Chroma: Academy Carols (itch.io) Giveaway",
-      "description": "Grab Dual Chroma: Academy Carols for free on itch.io! Dual Chroma: Academy Carols is a slice-of-life Visual Novel. Check it out, If you are a fan of this type of game!",
-      "category": "game",
-      "platforms": [
-        "PC",
-        "Itch.io",
-        "DRM-Free"
-      ],
-      "currentPrice": "0",
-      "url": "https://www.gamerpower.com/dual-chroma-academy-carols-itch-io-giveaway",
-      "imageUrl": "https://www.gamerpower.com/offers/1b/63c6f67bb9c8b.jpg",
-      "startsAt": "2023-01-17T20:26:51.000Z",
-      "source": "GamerPower",
-      "sourceUrl": "https://www.gamerpower.com/dual-chroma-academy-carols-itch-io-giveaway",
-      "fetchedAt": "2026-11-27T10:48:28.582Z"
-    },
-    "queuedAt": "2026-11-27T10:48:28.582Z",
-    "status": "sending"
-  },
-  {
     "key": "dbc675b016bb95218e057174f9ef0093fb667e2c3f1d0f400c9259be7214a6f4",
     "channelId": "free-games",
     "offer": {
