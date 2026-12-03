@@ -122,5 +122,53 @@
     },
     "queuedAt": "2026-12-03T15:00:22.861Z",
     "status": "queued"
+  },
+  {
+    "key": "6672af3383e772fc7b73d1adaf49e69519b0944d4657c943a4e5bd76c0845bb5",
+    "channelId": "free-games",
+    "offer": {
+      "id": "gamerpower:3870",
+      "title": "Hidden around the World (Mobile) Giveaway",
+      "description": "Hidden around the World (Mobile version) is free until December 10 on the Epic Games Store App for iPhone, iPad, and Android.\r\n\r\nNote: May not be available in all regions.",
+      "category": "game",
+      "platforms": [
+        "Android",
+        "iOS"
+      ],
+      "currentPrice": "0",
+      "url": "https://www.gamerpower.com/hidden-around-the-world-mobile-giveaway",
+      "imageUrl": "https://www.gamerpower.com/offers/1b/6b119473de1d9.jpg",
+      "startsAt": "2026-12-03T11:10:27.000Z",
+      "endsAt": "2026-12-10T00:00:00.000Z",
+      "source": "GamerPower",
+      "sourceUrl": "https://www.gamerpower.com/hidden-around-the-world-mobile-giveaway",
+      "fetchedAt": "2026-12-03T18:00:21.118Z"
+    },
+    "queuedAt": "2026-12-03T18:00:21.118Z",
+    "status": "queued"
+  },
+  {
+    "key": "2a4692333e729b569ff2a5667f5c38e72288d1cdc0120e7710f6f996a084e124",
+    "channelId": "free-games",
+    "offer": {
+      "id": "gamerpower:3869",
+      "title": "Strange Antiquities (Epic Games) Giveaway",
+      "description": "Grab Strange Antiquities for free on the Epic Games Store this week! A cozy 2D simulation game where you become the custodian of a shop filled with mysterious antiquities. Don't miss it!",
+      "category": "game",
+      "platforms": [
+        "PC",
+        "Epic Games Store"
+      ],
+      "currentPrice": "0",
+      "url": "https://www.gamerpower.com/strange-antiquities-epic-games-giveaway",
+      "imageUrl": "https://www.gamerpower.com/offers/1b/6b119210cd1c2.jpg",
+      "startsAt": "2026-12-03T11:00:16.000Z",
+      "endsAt": "2026-12-10T00:00:00.000Z",
+      "source": "GamerPower",
+      "sourceUrl": "https://www.gamerpower.com/strange-antiquities-epic-games-giveaway",
+      "fetchedAt": "2026-12-03T18:00:21.118Z"
+    },
+    "queuedAt": "2026-12-03T18:00:21.118Z",
+    "status": "queued"
   }
 ]
