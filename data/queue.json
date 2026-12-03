@@ -1,27 +1,5 @@
 [
   {
-    "key": "202f2610a55747aa1d9bdf2fd3c286cac2ac514754924c420dcba098a9797c9c",
-    "channelId": "free-games",
-    "offer": {
-      "id": "gamerpower:3251",
-      "title": "Sharknado VR (Rift) Giveaway",
-      "description": "Ready to relive Sharknado? Grab Sharknado VR (Rift S, Rift) for free via Meta. Sharknado VR puts you in the middle of the action. Can you survive the flying sharks?",
-      "category": "game",
-      "platforms": [
-        "VR"
-      ],
-      "currentPrice": "0",
-      "url": "https://www.gamerpower.com/sharknado-vr-rift-giveaway",
-      "imageUrl": "https://www.gamerpower.com/offers/1b/689aece93310e.jpg",
-      "startsAt": "2025-08-12T03:27:37.000Z",
-      "source": "GamerPower",
-      "sourceUrl": "https://www.gamerpower.com/sharknado-vr-rift-giveaway",
-      "fetchedAt": "2026-11-27T10:48:28.582Z"
-    },
-    "queuedAt": "2026-11-27T10:48:28.582Z",
-    "status": "sending"
-  },
-  {
     "key": "6852a5a1e16644a51c0f48713fb237c768eae6c8bbc6f7a62582b1660247c075",
     "channelId": "free-games",
     "offer": {

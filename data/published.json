@@ -434,5 +434,28 @@
     },
     "messageId": 21,
     "sentAt": "2026-12-02T18:00:28.659Z"
+  },
+  {
+    "key": "202f2610a55747aa1d9bdf2fd3c286cac2ac514754924c420dcba098a9797c9c",
+    "channelId": "free-games",
+    "offer": {
+      "id": "gamerpower:3251",
+      "title": "Sharknado VR (Rift) Giveaway",
+      "description": "Ready to relive Sharknado? Grab Sharknado VR (Rift S, Rift) for free via Meta. Sharknado VR puts you in the middle of the action. Can you survive the flying sharks?",
+      "category": "game",
+      "platforms": [
+        "VR"
+      ],
+      "currentPrice": "0",
+      "url": "https://www.gamerpower.com/sharknado-vr-rift-giveaway",
+      "imageUrl": "https://www.gamerpower.com/offers/1b/689aece93310e.jpg",
+      "startsAt": "2025-08-12T03:27:37.000Z",
+      "source": "GamerPower",
+      "sourceUrl": "https://www.gamerpower.com/sharknado-vr-rift-giveaway",
+      "fetchedAt": "2026-11-27T10:48:28.582Z"
+    },
+    "messageId": 22,
+    "sentAt": "2026-12-03T06:00:24.434Z",
+    "shortsText": "Shorts: Sharknado VR (Rift)\nИсточник: https://www.gamerpower.com/sharknado-vr-rift-giveaway\nПрямая ссылка: https://www.gamerpower.com/sharknado-vr-rift-giveaway\nСрок окончания не указан.\nПост: https://t.me/halyava_exe_hub/22\n\nПромпт для Gemini: Создай вертикальный ролик 9:16 длительностью около 10 секунд в стиле ретро-терминала Халява.exe. Используй только собственную пиксельную графику, фон #0B0E13, акценты #39FF88 и #FFCC00, текст #F5F5F5. Без чужого геймплея, логотипов игр, платной музыки и резких вспышек. Чёткий крупный текст для телефона. Не добавляй фактов, которых нет ниже.\n0–3 с: крупно «Sharknado VR (Rift)».\n3–7 с: «можно забрать бесплатно».\n7–10 с: «Ссылка в канале · Запусти халяву».\nРусская озвучка: «Sharknado VR (Rift): можно забрать бесплатно. Ссылка — в Халява.exe.»\nЭкранный текст: «Sharknado VR (Rift)» / «можно забрать бесплатно» / «Халява.exe».\nЗаголовок: Sharknado VR (Rift) — можно забрать бесплатно | Халява.exe\nОписание: можно забрать бесплатно. Условия и ссылка: https://t.me/halyava_exe_hub/22. Срок окончания не указан.\n#ХаляваExe #Бесплатно #Игры #Программы"
   }
 ]
