@@ -482,5 +482,29 @@
     "messageId": 23,
     "sentAt": "2026-12-03T12:00:24.658Z",
     "shortsText": "Shorts: Dual Chroma: Academy Carols (itch.io)\nИсточник: https://www.gamerpower.com/dual-chroma-academy-carols-itch-io-giveaway\nПрямая ссылка: https://www.gamerpower.com/dual-chroma-academy-carols-itch-io-giveaway\nСрок окончания не указан.\nПост: https://t.me/halyava_exe_hub/23\n\nПромпт для Gemini: Создай вертикальный ролик 9:16 длительностью около 10 секунд в стиле ретро-терминала Халява.exe. Используй только собственную пиксельную графику, фон #0B0E13, акценты #39FF88 и #FFCC00, текст #F5F5F5. Без чужого геймплея, логотипов игр, платной музыки и резких вспышек. Чёткий крупный текст для телефона. Не добавляй фактов, которых нет ниже.\n0–3 с: крупно «Dual Chroma: Academy Carols (itch.io)».\n3–7 с: «можно забрать бесплатно».\n7–10 с: «Ссылка в канале · Запусти халяву».\nРусская озвучка: «Dual Chroma: Academy Carols (itch.io): можно забрать бесплатно. Ссылка — в Халява.exe.»\nЭкранный текст: «Dual Chroma: Academy Carols (itch.io)» / «можно забрать бесплатно» / «Халява.exe».\nЗаголовок: Dual Chroma: Academy Carols (itch.io) — можно забрать бесплатно | Халява.exe\nОписание: можно забрать бесплатно. Условия и ссылка: https://t.me/halyava_exe_hub/23. Срок окончания не указан.\n#ХаляваExe #Бесплатно #Игры #Программы"
+  },
+  {
+    "key": "d5890702c6d3614d4cc52689fd9dd2f2da1167a82025303b1b0bfb4a08cc71d7",
+    "channelId": "free-games",
+    "offer": {
+      "id": "gamerpower:3825",
+      "title": "MAFIA HOTEL (Epic Games) Giveaway",
+      "description": "Claim MAFIA HOTEL for free via Epic Games Store! MAFIA HOTEL is a 3d multiplayer social deduction game for up to 16 players.",
+      "category": "game",
+      "platforms": [
+        "PC",
+        "Epic Games Store"
+      ],
+      "currentPrice": "0",
+      "url": "https://www.gamerpower.com/mafia-hotel-epic-games-giveaway",
+      "imageUrl": "https://www.gamerpower.com/offers/1b/6add376bc36a0.jpg",
+      "startsAt": "2026-12-03T08:42:48.000Z",
+      "endsAt": "2026-12-07T00:00:00.000Z",
+      "source": "GamerPower",
+      "sourceUrl": "https://www.gamerpower.com/mafia-hotel-epic-games-giveaway",
+      "fetchedAt": "2026-12-03T15:00:22.861Z"
+    },
+    "messageId": 24,
+    "sentAt": "2026-12-03T18:00:26.326Z"
   }
 ]

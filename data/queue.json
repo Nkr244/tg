@@ -100,30 +100,6 @@
     "status": "uncertain"
   },
   {
-    "key": "d5890702c6d3614d4cc52689fd9dd2f2da1167a82025303b1b0bfb4a08cc71d7",
-    "channelId": "free-games",
-    "offer": {
-      "id": "gamerpower:3825",
-      "title": "MAFIA HOTEL (Epic Games) Giveaway",
-      "description": "Claim MAFIA HOTEL for free via Epic Games Store! MAFIA HOTEL is a 3d multiplayer social deduction game for up to 16 players.",
-      "category": "game",
-      "platforms": [
-        "PC",
-        "Epic Games Store"
-      ],
-      "currentPrice": "0",
-      "url": "https://www.gamerpower.com/mafia-hotel-epic-games-giveaway",
-      "imageUrl": "https://www.gamerpower.com/offers/1b/6add376bc36a0.jpg",
-      "startsAt": "2026-12-03T08:42:48.000Z",
-      "endsAt": "2026-12-07T00:00:00.000Z",
-      "source": "GamerPower",
-      "sourceUrl": "https://www.gamerpower.com/mafia-hotel-epic-games-giveaway",
-      "fetchedAt": "2026-12-03T15:00:22.861Z"
-    },
-    "queuedAt": "2026-12-03T15:00:22.861Z",
-    "status": "sending"
-  },
-  {
     "key": "6672af3383e772fc7b73d1adaf49e69519b0944d4657c943a4e5bd76c0845bb5",
     "channelId": "free-games",
     "offer": {
