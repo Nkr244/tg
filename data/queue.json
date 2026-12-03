@@ -146,5 +146,28 @@
     },
     "queuedAt": "2026-12-03T18:00:21.118Z",
     "status": "queued"
+  },
+  {
+    "key": "696cf55055621e3d77cf30f47083d69f34717c26eed2bb5aa69b173fb98bdb71",
+    "channelId": "free-games",
+    "offer": {
+      "id": "gamerpower:1294",
+      "title": "Die Young (IndieGala) Giveaway",
+      "description": "Ready to dive into some intense survival action? Get Die Young for free via IndieGala! Die Young is a first-person open-world survival game with astonishing landscapes and parkour. Grab it now!",
+      "category": "game",
+      "platforms": [
+        "PC",
+        "DRM-Free"
+      ],
+      "currentPrice": "0",
+      "url": "https://www.gamerpower.com/die-young",
+      "imageUrl": "https://www.gamerpower.com/offers/1b/61aa6ac241369.jpg",
+      "startsAt": "2026-12-03T13:09:24.000Z",
+      "source": "GamerPower",
+      "sourceUrl": "https://www.gamerpower.com/die-young",
+      "fetchedAt": "2026-12-03T21:00:20.232Z"
+    },
+    "queuedAt": "2026-12-03T21:00:20.232Z",
+    "status": "queued"
   }
 ]
