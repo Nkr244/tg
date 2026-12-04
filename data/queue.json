@@ -1,28 +1,5 @@
 [
   {
-    "key": "dbc675b016bb95218e057174f9ef0093fb667e2c3f1d0f400c9259be7214a6f4",
-    "channelId": "free-games",
-    "offer": {
-      "id": "gamerpower:3334",
-      "title": "Mysterious House (IndieGala) Giveaway",
-      "description": "Mysterious House is free this week on Indiegala! Mysterious House is a indie 2d platformer filled with challenging puzzles and obstacles.",
-      "category": "game",
-      "platforms": [
-        "PC",
-        "DRM-Free"
-      ],
-      "currentPrice": "0",
-      "url": "https://www.gamerpower.com/mysterious-house-pc-giveaway",
-      "imageUrl": "https://www.gamerpower.com/offers/1b/68fcca241e9d0.jpg",
-      "startsAt": "2026-11-27T08:53:52.000Z",
-      "source": "GamerPower",
-      "sourceUrl": "https://www.gamerpower.com/mysterious-house-pc-giveaway",
-      "fetchedAt": "2026-11-27T15:00:48.378Z"
-    },
-    "queuedAt": "2026-11-27T15:00:48.378Z",
-    "status": "sending"
-  },
-  {
     "key": "390c51878cc164f80a3e735a7705a08caf9bd0dc303d1252a1f442db76802a9d",
     "channelId": "free-games",
     "offer": {
