@@ -48,30 +48,6 @@
     "status": "uncertain"
   },
   {
-    "key": "2a4692333e729b569ff2a5667f5c38e72288d1cdc0120e7710f6f996a084e124",
-    "channelId": "free-games",
-    "offer": {
-      "id": "gamerpower:3869",
-      "title": "Strange Antiquities (Epic Games) Giveaway",
-      "description": "Grab Strange Antiquities for free on the Epic Games Store this week! A cozy 2D simulation game where you become the custodian of a shop filled with mysterious antiquities. Don't miss it!",
-      "category": "game",
-      "platforms": [
-        "PC",
-        "Epic Games Store"
-      ],
-      "currentPrice": "0",
-      "url": "https://www.gamerpower.com/strange-antiquities-epic-games-giveaway",
-      "imageUrl": "https://www.gamerpower.com/offers/1b/6b119210cd1c2.jpg",
-      "startsAt": "2026-12-03T11:00:16.000Z",
-      "endsAt": "2026-12-10T00:00:00.000Z",
-      "source": "GamerPower",
-      "sourceUrl": "https://www.gamerpower.com/strange-antiquities-epic-games-giveaway",
-      "fetchedAt": "2026-12-03T18:00:21.118Z"
-    },
-    "queuedAt": "2026-12-03T18:00:21.118Z",
-    "status": "sending"
-  },
-  {
     "key": "696cf55055621e3d77cf30f47083d69f34717c26eed2bb5aa69b173fb98bdb71",
     "channelId": "free-games",
     "offer": {
