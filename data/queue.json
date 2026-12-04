@@ -23,58 +23,6 @@
     "status": "queued"
   },
   {
-    "key": "4f705f3988be6d2e8b04e10e039f793863bd764a8d79aeee6ea9ed1f89ac518e",
-    "channelId": "free-games",
-    "offer": {
-      "id": "github-ai:ollama/ollama",
-      "title": "Ollama",
-      "description": "Запускает языковые модели на вашем компьютере: можно общаться с ними и пробовать локальный AI без отправки запросов в облако. Полезно для экспериментов и работы с моделями; скорость зависит от оборудования.",
-      "summary": "Запускает языковые модели на вашем компьютере: можно общаться с ними и пробовать локальный AI без отправки запросов в облако. Полезно для экспериментов и работы с моделями; скорость зависит от оборудования.",
-      "category": "ai",
-      "offerType": "open_source",
-      "platforms": [
-        "Windows",
-        "macOS",
-        "Linux"
-      ],
-      "currentPrice": "0",
-      "url": "https://ollama.com/download",
-      "officialUrl": "https://ollama.com/download",
-      "sourceUrl": "https://github.com/ollama/ollama",
-      "source": "GitHub",
-      "conditions": "Лицензия: MIT. Для локальной работы нужна установка и подходящее оборудование. Облачные модели Ollama могут требовать оплаты.",
-      "popularity": 188304,
-      "fetchedAt": "2026-11-27T18:00:22.312Z"
-    },
-    "queuedAt": "2026-11-27T18:00:22.312Z",
-    "status": "queued"
-  },
-  {
-    "key": "8adcc37a4a1b83dd3b00f043f8d17ad62bcdf472f2ee03f2b2302e99addfe465",
-    "channelId": "free-games",
-    "offer": {
-      "id": "github-software:microsoft/powertoys",
-      "title": "PowerToys",
-      "description": "Бесплатный набор утилит Microsoft для Windows. Помогает удобно размещать окна, массово переименовывать файлы и переназначать клавиши. Полезен для повседневной работы и повторяющихся задач.",
-      "summary": "Бесплатный набор утилит Microsoft для Windows. Помогает удобно размещать окна, массово переименовывать файлы и переназначать клавиши. Полезен для повседневной работы и повторяющихся задач.",
-      "category": "opensource",
-      "offerType": "open_source",
-      "platforms": [
-        "Windows 10/11"
-      ],
-      "currentPrice": "0",
-      "url": "https://learn.microsoft.com/en-us/windows/powertoys/install",
-      "officialUrl": "https://learn.microsoft.com/en-us/windows/powertoys/install",
-      "sourceUrl": "https://github.com/microsoft/PowerToys",
-      "source": "GitHub",
-      "conditions": "Лицензия: MIT. Требуется Windows 10 версии 2004 или новее либо Windows 11.",
-      "popularity": 141476,
-      "fetchedAt": "2026-11-27T18:00:22.312Z"
-    },
-    "queuedAt": "2026-11-27T18:00:22.312Z",
-    "status": "queued"
-  },
-  {
     "key": "390c51878cc164f80a3e735a7705a08caf9bd0dc303d1252a1f442db76802a9d",
     "channelId": "free-games",
     "offer": {
