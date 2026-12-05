@@ -579,5 +579,29 @@
     },
     "messageId": 27,
     "sentAt": "2026-12-04T18:00:37.430Z"
+  },
+  {
+    "key": "696cf55055621e3d77cf30f47083d69f34717c26eed2bb5aa69b173fb98bdb71",
+    "channelId": "free-games",
+    "offer": {
+      "id": "gamerpower:1294",
+      "title": "Die Young (IndieGala) Giveaway",
+      "description": "Ready to dive into some intense survival action? Get Die Young for free via IndieGala! Die Young is a first-person open-world survival game with astonishing landscapes and parkour. Grab it now!",
+      "category": "game",
+      "platforms": [
+        "PC",
+        "DRM-Free"
+      ],
+      "currentPrice": "0",
+      "url": "https://www.gamerpower.com/die-young",
+      "imageUrl": "https://www.gamerpower.com/offers/1b/61aa6ac241369.jpg",
+      "startsAt": "2026-12-03T13:09:24.000Z",
+      "source": "GamerPower",
+      "sourceUrl": "https://www.gamerpower.com/die-young",
+      "fetchedAt": "2026-12-03T21:00:20.232Z"
+    },
+    "messageId": 28,
+    "sentAt": "2026-12-05T06:00:22.895Z",
+    "shortsText": "Shorts: Die Young (IndieGala)\nИсточник: https://www.gamerpower.com/die-young\nПрямая ссылка: https://www.gamerpower.com/die-young\nСрок окончания не указан.\nПост: https://t.me/halyava_exe_hub/28\n\nПромпт для Gemini: Создай вертикальный ролик 9:16 длительностью около 10 секунд в стиле ретро-терминала Халява.exe. Используй только собственную пиксельную графику, фон #0B0E13, акценты #39FF88 и #FFCC00, текст #F5F5F5. Без чужого геймплея, логотипов игр, платной музыки и резких вспышек. Чёткий крупный текст для телефона. Не добавляй фактов, которых нет ниже.\n0–3 с: крупно «Die Young (IndieGala)».\n3–7 с: «можно забрать бесплатно».\n7–10 с: «Ссылка в канале · Запусти халяву».\nРусская озвучка: «Die Young (IndieGala): можно забрать бесплатно. Ссылка — в Халява.exe.»\nЭкранный текст: «Die Young (IndieGala)» / «можно забрать бесплатно» / «Халява.exe».\nЗаголовок: Die Young (IndieGala) — можно забрать бесплатно | Халява.exe\nОписание: можно забрать бесплатно. Условия и ссылка: https://t.me/halyava_exe_hub/28. Срок окончания не указан.\n#ХаляваExe #Бесплатно #Игры #Программы"
   }
 ]
