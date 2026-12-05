@@ -631,5 +631,30 @@
     "messageId": 29,
     "sentAt": "2026-12-05T12:00:20.630Z",
     "shortsText": "Shorts: Ollama\nИсточник: https://github.com/ollama/ollama\nПрямая ссылка: https://ollama.com/download\nСрок окончания не указан.\nПост: https://t.me/halyava_exe_hub/29\n\nПромпт для Gemini: Создай вертикальный ролик 9:16 длительностью около 10 секунд в стиле ретро-терминала Халява.exe. Используй только собственную пиксельную графику, фон #0B0E13, акценты #39FF88 и #FFCC00, текст #F5F5F5. Без чужого геймплея, логотипов игр, платной музыки и резких вспышек. Чёткий крупный текст для телефона. Не добавляй фактов, которых нет ниже.\n0–3 с: крупно «Ollama».\n3–7 с: «открытый проект».\n7–10 с: «Ссылка в канале · Запусти халяву».\nРусская озвучка: «Ollama: открытый проект. Ссылка — в Халява.exe.»\nЭкранный текст: «Ollama» / «открытый проект» / «Халява.exe».\nЗаголовок: Ollama — открытый проект | Халява.exe\nОписание: открытый проект. Условия и ссылка: https://t.me/halyava_exe_hub/29. Срок окончания не указан.\n#ХаляваExe #Бесплатно #Игры #Программы"
+  },
+  {
+    "key": "8adcc37a4a1b83dd3b00f043f8d17ad62bcdf472f2ee03f2b2302e99addfe465",
+    "channelId": "free-games",
+    "offer": {
+      "id": "github-software:microsoft/powertoys",
+      "title": "PowerToys",
+      "description": "Бесплатный набор утилит Microsoft для Windows. Помогает удобно размещать окна, массово переименовывать файлы и переназначать клавиши. Полезен для повседневной работы и повторяющихся задач.",
+      "summary": "Бесплатный набор утилит Microsoft для Windows. Помогает удобно размещать окна, массово переименовывать файлы и переназначать клавиши. Полезен для повседневной работы и повторяющихся задач.",
+      "category": "opensource",
+      "offerType": "open_source",
+      "platforms": [
+        "Windows 10/11"
+      ],
+      "currentPrice": "0",
+      "url": "https://learn.microsoft.com/en-us/windows/powertoys/install",
+      "officialUrl": "https://learn.microsoft.com/en-us/windows/powertoys/install",
+      "sourceUrl": "https://github.com/microsoft/PowerToys",
+      "source": "GitHub",
+      "conditions": "Лицензия: MIT. Требуется Windows 10 версии 2004 или новее либо Windows 11.",
+      "popularity": 141778,
+      "fetchedAt": "2026-12-04T21:00:22.494Z"
+    },
+    "messageId": 30,
+    "sentAt": "2026-12-05T18:00:31.900Z"
   }
 ]
