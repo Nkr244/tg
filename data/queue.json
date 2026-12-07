@@ -25,30 +25,6 @@
     "status": "uncertain"
   },
   {
-    "key": "5ee6b6ffeaa22442a495be63822f8b16bf5282d6ae0c559e9cfc11a8accb2a80",
-    "channelId": "free-games",
-    "offer": {
-      "id": "gamerpower:3874",
-      "title": "Zi (Epic Games) Giveaway",
-      "description": "Download Zi for free on Epic Games Store! Zi is a 3d casual battle tank shooter with physics and a map editor.",
-      "category": "game",
-      "platforms": [
-        "PC",
-        "Epic Games Store"
-      ],
-      "currentPrice": "0",
-      "url": "https://www.gamerpower.com/zi-epic-games-giveaway",
-      "imageUrl": "https://www.gamerpower.com/offers/1b/6b16def33d391.jpg",
-      "startsAt": "2026-12-07T11:29:39.000Z",
-      "endsAt": "2026-12-14T00:00:00.000Z",
-      "source": "GamerPower",
-      "sourceUrl": "https://www.gamerpower.com/zi-epic-games-giveaway",
-      "fetchedAt": "2026-12-07T18:00:21.979Z"
-    },
-    "queuedAt": "2026-12-07T18:00:21.979Z",
-    "status": "sending"
-  },
-  {
     "key": "2114d85d8bd538823ac0e2cd808dbabff50ed7043ba407fad51f40d2de8f415e",
     "channelId": "free-games",
     "offer": {
