@@ -23,29 +23,5 @@
     },
     "queuedAt": "2026-12-02T15:00:21.680Z",
     "status": "uncertain"
-  },
-  {
-    "key": "2114d85d8bd538823ac0e2cd808dbabff50ed7043ba407fad51f40d2de8f415e",
-    "channelId": "free-games",
-    "offer": {
-      "id": "gamerpower:3873",
-      "title": "Julai (Epic Games) Giveaway",
-      "description": "Scoop Julai for free via Epic Games Store! Julai is a indie 3d sci-fi shooter.",
-      "category": "game",
-      "platforms": [
-        "PC",
-        "Epic Games Store"
-      ],
-      "currentPrice": "0",
-      "url": "https://www.gamerpower.com/julai-epic-games-giveaway",
-      "imageUrl": "https://www.gamerpower.com/offers/1b/6b16dd6860538.jpg",
-      "startsAt": "2026-12-07T11:23:04.000Z",
-      "endsAt": "2026-12-14T00:00:00.000Z",
-      "source": "GamerPower",
-      "sourceUrl": "https://www.gamerpower.com/julai-epic-games-giveaway",
-      "fetchedAt": "2026-12-07T18:00:21.979Z"
-    },
-    "queuedAt": "2026-12-07T18:00:21.979Z",
-    "status": "sending"
   }
 ]
