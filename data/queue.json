@@ -73,30 +73,6 @@
     "status": "queued"
   },
   {
-    "key": "0ccd13342ac30e36bbef8b7b80d2c483ebcccf82400e6c34c7076df2a7c77ced",
-    "channelId": "free-games",
-    "offer": {
-      "id": "gamerpower:3880",
-      "title": "Horn (Mobile) Giveaway",
-      "description": "Horn (Mobile version) is free until December 17 on the Epic Games Store App for iPhone, iPad, and Android.\r\n\r\nNote: May not be available in all regions.",
-      "category": "game",
-      "platforms": [
-        "Android",
-        "iOS"
-      ],
-      "currentPrice": "0",
-      "url": "https://www.gamerpower.com/horn-mobile-giveaway",
-      "imageUrl": "https://www.gamerpower.com/offers/1b/6b1ad107b29d4.jpg",
-      "startsAt": "2026-12-10T11:19:19.000Z",
-      "endsAt": "2026-12-17T00:00:00.000Z",
-      "source": "GamerPower",
-      "sourceUrl": "https://www.gamerpower.com/horn-mobile-giveaway",
-      "fetchedAt": "2026-12-10T18:00:20.138Z"
-    },
-    "queuedAt": "2026-12-10T18:00:20.138Z",
-    "status": "sending"
-  },
-  {
     "key": "82a4e0e1c434cd001dfe6f77d27b9bef191fb7723ce13a6d8c94837bb937eb6e",
     "channelId": "free-games",
     "offer": {

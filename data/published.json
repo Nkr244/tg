@@ -755,5 +755,29 @@
     "messageId": 34,
     "sentAt": "2026-12-10T12:00:28.409Z",
     "shortsText": "Shorts: TTPK (Stove)\nИсточник: https://www.gamerpower.com/ttpk-stove-giveaway\nПрямая ссылка: https://www.gamerpower.com/ttpk-stove-giveaway\nСрок по источнику: 2026-12-22; точное время проверьте на странице акции.\nПост: https://t.me/halyava_exe_hub/34\n\nПромпт для Gemini: Создай вертикальный ролик 9:16 длительностью около 10 секунд в стиле ретро-терминала Халява.exe. Используй только собственную пиксельную графику, фон #0B0E13, акценты #39FF88 и #FFCC00, текст #F5F5F5. Без чужого геймплея, логотипов игр, платной музыки и резких вспышек. Чёткий крупный текст для телефона. Не добавляй фактов, которых нет ниже.\n0–3 с: крупно «TTPK (Stove)».\n3–7 с: «можно забрать бесплатно».\n7–10 с: «Ссылка в канале · Запусти халяву».\nРусская озвучка: «TTPK (Stove): можно забрать бесплатно. Ссылка — в Халява.exe.»\nЭкранный текст: «TTPK (Stove)» / «можно забрать бесплатно» / «Халява.exe».\nЗаголовок: TTPK (Stove) — можно забрать бесплатно | Халява.exe\nОписание: можно забрать бесплатно. Условия и ссылка: https://t.me/halyava_exe_hub/34. Срок по источнику: 2026-12-22; точное время проверьте на странице акции.\n#ХаляваExe #Бесплатно #Игры #Программы"
+  },
+  {
+    "key": "0ccd13342ac30e36bbef8b7b80d2c483ebcccf82400e6c34c7076df2a7c77ced",
+    "channelId": "free-games",
+    "offer": {
+      "id": "gamerpower:3880",
+      "title": "Horn (Mobile) Giveaway",
+      "description": "Horn (Mobile version) is free until December 17 on the Epic Games Store App for iPhone, iPad, and Android.\r\n\r\nNote: May not be available in all regions.",
+      "category": "game",
+      "platforms": [
+        "Android",
+        "iOS"
+      ],
+      "currentPrice": "0",
+      "url": "https://www.gamerpower.com/horn-mobile-giveaway",
+      "imageUrl": "https://www.gamerpower.com/offers/1b/6b1ad107b29d4.jpg",
+      "startsAt": "2026-12-10T11:19:19.000Z",
+      "endsAt": "2026-12-17T00:00:00.000Z",
+      "source": "GamerPower",
+      "sourceUrl": "https://www.gamerpower.com/horn-mobile-giveaway",
+      "fetchedAt": "2026-12-10T18:00:20.138Z"
+    },
+    "messageId": 35,
+    "sentAt": "2026-12-10T18:00:24.893Z"
   }
 ]
