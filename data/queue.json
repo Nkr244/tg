@@ -47,5 +47,76 @@
     },
     "queuedAt": "2026-12-09T21:00:21.838Z",
     "status": "queued"
+  },
+  {
+    "key": "3e06c602b04de8556490f19457a71cb97af6d1950b7584117c49e9aa4987206a",
+    "channelId": "free-games",
+    "offer": {
+      "id": "gamerpower:3878",
+      "title": "TTPK (Stove) Giveaway",
+      "description": "Claim TTPK for free via Stove. TTPK is a 2d vertical pixel-art rhythm action game.",
+      "category": "game",
+      "platforms": [
+        "PC"
+      ],
+      "currentPrice": "0",
+      "url": "https://www.gamerpower.com/ttpk-stove-giveaway",
+      "imageUrl": "https://www.gamerpower.com/offers/1b/6b1a0b99b867e.jpg",
+      "startsAt": "2026-12-09T21:16:57.000Z",
+      "endsAt": "2026-12-22T00:00:00.000Z",
+      "source": "GamerPower",
+      "sourceUrl": "https://www.gamerpower.com/ttpk-stove-giveaway",
+      "fetchedAt": "2026-12-10T03:00:30.808Z"
+    },
+    "queuedAt": "2026-12-10T03:00:30.808Z",
+    "status": "queued"
+  },
+  {
+    "key": "d1d0b774a219f54fb984ad5db83a6b076bc61f4719afe01c96200503254407eb",
+    "channelId": "free-games",
+    "offer": {
+      "id": "gamerpower:3877",
+      "title": "PInlody Midnight Gold (Epic Games) Giveaway",
+      "description": "Claim PInlody Midnight Gold for free on Epic Games Store! PInlody Midnight Gold is a 2d pinball game.",
+      "category": "game",
+      "platforms": [
+        "PC",
+        "Epic Games Store"
+      ],
+      "currentPrice": "0",
+      "url": "https://www.gamerpower.com/pinlody-midnight-gold-epic-games-giveaway",
+      "imageUrl": "https://www.gamerpower.com/offers/1b/6b1a077733ee3.jpg",
+      "startsAt": "2026-12-09T20:59:19.000Z",
+      "endsAt": "2027-01-09T00:00:00.000Z",
+      "source": "GamerPower",
+      "sourceUrl": "https://www.gamerpower.com/pinlody-midnight-gold-epic-games-giveaway",
+      "fetchedAt": "2026-12-10T03:00:30.808Z"
+    },
+    "queuedAt": "2026-12-10T03:00:30.808Z",
+    "status": "queued"
+  },
+  {
+    "key": "0f6466991d6a840ee5b78bf9492076b91743a84482d2477826b0948ac7d74920",
+    "channelId": "free-games",
+    "offer": {
+      "id": "gamerpower:3876",
+      "title": "Wondering Heart (Epic Games) Giveaway",
+      "description": "Download Wondering Heart for free via Epic Games Store! Wondering Heart is a 2d casual picture puzzle game with 21 illustrated scenes, Check it out!",
+      "category": "game",
+      "platforms": [
+        "PC",
+        "Epic Games Store"
+      ],
+      "currentPrice": "0",
+      "url": "https://www.gamerpower.com/wondering-heart-epic-games-giveaway",
+      "imageUrl": "https://www.gamerpower.com/offers/1b/6b1a056d75138.jpg",
+      "startsAt": "2026-12-09T20:50:37.000Z",
+      "endsAt": "2027-01-09T00:00:00.000Z",
+      "source": "GamerPower",
+      "sourceUrl": "https://www.gamerpower.com/wondering-heart-epic-games-giveaway",
+      "fetchedAt": "2026-12-10T03:00:30.808Z"
+    },
+    "queuedAt": "2026-12-10T03:00:30.808Z",
+    "status": "queued"
   }
 ]
