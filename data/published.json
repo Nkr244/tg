@@ -779,5 +779,30 @@
     },
     "messageId": 35,
     "sentAt": "2026-12-10T18:00:24.893Z"
+  },
+  {
+    "key": "82a4e0e1c434cd001dfe6f77d27b9bef191fb7723ce13a6d8c94837bb937eb6e",
+    "channelId": "free-games",
+    "offer": {
+      "id": "gamerpower:3879",
+      "title": "Skull and Bones Deluxe Edition (Epic Games) Giveaway",
+      "description": "Set sail into this giveaway and grab Skull and Bones Deluxe Edition for FREE on the Epic Games Store! Skull and Bones Deluxe Edition is a popular open-world pirate action RPG from Ubisoft! Don´t miss it!",
+      "category": "game",
+      "platforms": [
+        "PC",
+        "Epic Games Store"
+      ],
+      "currentPrice": "0",
+      "url": "https://www.gamerpower.com/skull-and-bones-deluxe-edition-epic-games-giveaway",
+      "imageUrl": "https://www.gamerpower.com/offers/1b/6b1acda17369a.jpg",
+      "startsAt": "2026-12-10T11:04:49.000Z",
+      "endsAt": "2026-12-17T00:00:00.000Z",
+      "source": "GamerPower",
+      "sourceUrl": "https://www.gamerpower.com/skull-and-bones-deluxe-edition-epic-games-giveaway",
+      "fetchedAt": "2026-12-10T18:00:20.138Z"
+    },
+    "messageId": 36,
+    "sentAt": "2026-12-11T06:00:28.257Z",
+    "shortsText": "Shorts: Skull and Bones Deluxe Edition\nИсточник: https://www.gamerpower.com/skull-and-bones-deluxe-edition-epic-games-giveaway\nПрямая ссылка: https://www.gamerpower.com/skull-and-bones-deluxe-edition-epic-games-giveaway\nСрок по источнику: 2026-12-17; точное время проверьте на странице акции.\nПост: https://t.me/halyava_exe_hub/36\n\nПромпт для Gemini: Создай вертикальный ролик 9:16 длительностью около 10 секунд в стиле ретро-терминала Халява.exe. Используй только собственную пиксельную графику, фон #0B0E13, акценты #39FF88 и #FFCC00, текст #F5F5F5. Без чужого геймплея, логотипов игр, платной музыки и резких вспышек. Чёткий крупный текст для телефона. Не добавляй фактов, которых нет ниже.\n0–3 с: крупно «Skull and Bones Deluxe Edition».\n3–7 с: «можно забрать бесплатно».\n7–10 с: «Ссылка в канале · Запусти халяву».\nРусская озвучка: «Skull and Bones Deluxe Edition: можно забрать бесплатно. Ссылка — в Халява.exe.»\nЭкранный текст: «Skull and Bones Deluxe Edition» / «можно забрать бесплатно» / «Халява.exe».\nЗаголовок: Skull and Bones Deluxe Edition — можно забрать бесплатно | Халява.exe\nОписание: можно забрать бесплатно. Условия и ссылка: https://t.me/halyava_exe_hub/36. Срок по источнику: 2026-12-17; точное время проверьте на странице акции.\n#ХаляваExe #Бесплатно #Игры #Программы"
   }
 ]
