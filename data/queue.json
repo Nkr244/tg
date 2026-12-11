@@ -25,30 +25,6 @@
     "status": "uncertain"
   },
   {
-    "key": "d1d0b774a219f54fb984ad5db83a6b076bc61f4719afe01c96200503254407eb",
-    "channelId": "free-games",
-    "offer": {
-      "id": "gamerpower:3877",
-      "title": "PInlody Midnight Gold (Epic Games) Giveaway",
-      "description": "Claim PInlody Midnight Gold for free on Epic Games Store! PInlody Midnight Gold is a 2d pinball game.",
-      "category": "game",
-      "platforms": [
-        "PC",
-        "Epic Games Store"
-      ],
-      "currentPrice": "0",
-      "url": "https://www.gamerpower.com/pinlody-midnight-gold-epic-games-giveaway",
-      "imageUrl": "https://www.gamerpower.com/offers/1b/6b1a077733ee3.jpg",
-      "startsAt": "2026-12-09T20:59:19.000Z",
-      "endsAt": "2027-01-09T00:00:00.000Z",
-      "source": "GamerPower",
-      "sourceUrl": "https://www.gamerpower.com/pinlody-midnight-gold-epic-games-giveaway",
-      "fetchedAt": "2026-12-10T03:00:30.808Z"
-    },
-    "queuedAt": "2026-12-10T03:00:30.808Z",
-    "status": "sending"
-  },
-  {
     "key": "0f6466991d6a840ee5b78bf9492076b91743a84482d2477826b0948ac7d74920",
     "channelId": "free-games",
     "offer": {
