@@ -23,29 +23,5 @@
     },
     "queuedAt": "2026-12-02T15:00:21.680Z",
     "status": "uncertain"
-  },
-  {
-    "key": "0f6466991d6a840ee5b78bf9492076b91743a84482d2477826b0948ac7d74920",
-    "channelId": "free-games",
-    "offer": {
-      "id": "gamerpower:3876",
-      "title": "Wondering Heart (Epic Games) Giveaway",
-      "description": "Download Wondering Heart for free via Epic Games Store! Wondering Heart is a 2d casual picture puzzle game with 21 illustrated scenes, Check it out!",
-      "category": "game",
-      "platforms": [
-        "PC",
-        "Epic Games Store"
-      ],
-      "currentPrice": "0",
-      "url": "https://www.gamerpower.com/wondering-heart-epic-games-giveaway",
-      "imageUrl": "https://www.gamerpower.com/offers/1b/6b1a056d75138.jpg",
-      "startsAt": "2026-12-09T20:50:37.000Z",
-      "endsAt": "2027-01-09T00:00:00.000Z",
-      "source": "GamerPower",
-      "sourceUrl": "https://www.gamerpower.com/wondering-heart-epic-games-giveaway",
-      "fetchedAt": "2026-12-10T03:00:30.808Z"
-    },
-    "queuedAt": "2026-12-10T03:00:30.808Z",
-    "status": "sending"
   }
 ]
