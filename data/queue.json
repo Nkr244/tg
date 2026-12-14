@@ -23,5 +23,29 @@
     },
     "queuedAt": "2026-12-02T15:00:21.680Z",
     "status": "uncertain"
+  },
+  {
+    "key": "208e9b9727e19cd15df98fe02cab81f947ec21518c8dbd75be73e3951bd8e366",
+    "channelId": "free-games",
+    "offer": {
+      "id": "gamerpower:3843",
+      "title": "Letter Quest: Grimm's Journey Remastered Steam Key Giveaway",
+      "description": "Grab free Steam keys for Letter Quest: Grimm's Journey Remastered via Fanatical! Letter Quest: Grimm's Journey Remastered is a 2d turn-based RPG with clever wordplay. Don´t miss it!",
+      "category": "game",
+      "platforms": [
+        "PC",
+        "Steam"
+      ],
+      "currentPrice": "0",
+      "url": "https://www.gamerpower.com/letter-quest-grimm-s-journey-remastered-steam-key-giveaway",
+      "imageUrl": "https://www.gamerpower.com/offers/1b/6aeb27dbc0e38.jpg",
+      "startsAt": "2026-12-14T09:06:46.000Z",
+      "endsAt": "2026-12-15T00:00:00.000Z",
+      "source": "GamerPower",
+      "sourceUrl": "https://www.gamerpower.com/letter-quest-grimm-s-journey-remastered-steam-key-giveaway",
+      "fetchedAt": "2026-12-14T15:00:25.907Z"
+    },
+    "queuedAt": "2026-12-14T15:00:25.907Z",
+    "status": "queued"
   }
 ]
