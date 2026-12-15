@@ -23,29 +23,5 @@
     },
     "queuedAt": "2026-12-02T15:00:21.680Z",
     "status": "uncertain"
-  },
-  {
-    "key": "1831e0a483f3c6cc7e683dc75fc7cefec4187ab4bad2f5138ffb3a99021271fc",
-    "channelId": "free-games",
-    "offer": {
-      "id": "gamerpower:3886",
-      "title": "Bunnyhop (Epic Games) Giveaway",
-      "description": "Hop into something adorable! Bunnyhop is a cozy little side-scrolling adventure set in Cloverbell Valley, where you'll bounce through all four changing seasons gathering fresh veggies and rescuing your bunny buddies. And right now you can grab it free to keep on the Epic Games Store until December 31, 2026, so don't let this one hop away!",
-      "category": "game",
-      "platforms": [
-        "PC",
-        "Epic Games Store"
-      ],
-      "currentPrice": "0",
-      "url": "https://www.gamerpower.com/bunnyhop-epic-games-giveaway",
-      "imageUrl": "https://www.gamerpower.com/offers/1b/6b207153c5fa5.jpg",
-      "startsAt": "2026-12-14T17:50:51.000Z",
-      "endsAt": "2026-12-31T00:00:00.000Z",
-      "source": "GamerPower",
-      "sourceUrl": "https://www.gamerpower.com/bunnyhop-epic-games-giveaway",
-      "fetchedAt": "2026-12-15T00:00:25.263Z"
-    },
-    "queuedAt": "2026-12-15T00:00:25.263Z",
-    "status": "sending"
   }
 ]
