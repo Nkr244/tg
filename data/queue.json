@@ -23,5 +23,29 @@
     },
     "queuedAt": "2026-12-02T15:00:21.680Z",
     "status": "uncertain"
+  },
+  {
+    "key": "6e085d916607c00290b9c1891b03a10783e0ac10d3b43aab0bd18fcb4c5c0cf8",
+    "channelId": "free-games",
+    "offer": {
+      "id": "gamerpower:3887",
+      "title": "Courier of the Dead (Epic Games) Giveaway",
+      "description": "Some deliveries are heavier than others. Courier of the Dead is a slow-burn psychological adventure game where you carry messages from the dead so their souls can finally rest. It is free to keep on the Epic Games Store for a limited time, so grab it before this route closes for good!",
+      "category": "game",
+      "platforms": [
+        "PC",
+        "Epic Games Store"
+      ],
+      "currentPrice": "0",
+      "url": "https://www.gamerpower.com/courier-of-the-dead-epic-games-giveaway",
+      "imageUrl": "https://www.gamerpower.com/offers/1b/6b21cfbee416f.jpg",
+      "startsAt": "2026-12-15T18:42:05.000Z",
+      "endsAt": "2027-01-03T00:00:00.000Z",
+      "source": "GamerPower",
+      "sourceUrl": "https://www.gamerpower.com/courier-of-the-dead-epic-games-giveaway",
+      "fetchedAt": "2026-12-16T03:00:22.024Z"
+    },
+    "queuedAt": "2026-12-16T03:00:22.024Z",
+    "status": "queued"
   }
 ]
