@@ -23,5 +23,30 @@
     },
     "queuedAt": "2026-12-02T15:00:21.680Z",
     "status": "uncertain"
+  },
+  {
+    "key": "58291d0802e9903417bc5b187358efb72af58211a43e7540565e80e8366f68b7",
+    "channelId": "free-games",
+    "offer": {
+      "id": "gamerpower:3829",
+      "title": "MOLOKAUST (itch.io) Giveaway",
+      "description": "Download MOLOKAUST for free via itch.io! MOLOKAUST is a 3d first-person survival game with realistic graphics and unforgiving gameplay.",
+      "category": "game",
+      "platforms": [
+        "PC",
+        "Itch.io",
+        "DRM-Free"
+      ],
+      "currentPrice": "0",
+      "url": "https://www.gamerpower.com/molokaust-itch-io-giveaway",
+      "imageUrl": "https://www.gamerpower.com/offers/1b/6ae25ef1a9917.jpg",
+      "startsAt": "2026-10-28T16:45:37.000Z",
+      "endsAt": "2026-12-20T00:00:00.000Z",
+      "source": "GamerPower",
+      "sourceUrl": "https://www.gamerpower.com/molokaust-itch-io-giveaway",
+      "fetchedAt": "2026-12-16T18:00:30.055Z"
+    },
+    "queuedAt": "2026-12-16T18:00:30.055Z",
+    "status": "queued"
   }
 ]
