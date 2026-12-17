@@ -23,29 +23,5 @@
     },
     "queuedAt": "2026-12-02T15:00:21.680Z",
     "status": "uncertain"
-  },
-  {
-    "key": "1edcb39af5f5a1e20677e0905093d0d76b5970024b1429f9c70faed71700024e",
-    "channelId": "free-games",
-    "offer": {
-      "id": "gamerpower:3888",
-      "title": "My Time at Sandrock (Epic Games) Giveaway",
-      "description": "Pack your bags for the desert, Builder! My Time at Sandrock is free to keep on the Epic Games Store for just 24 hours as part of the holiday mystery games, so do not sleep on this one! My Time at Sandrock is sequel to My Time at Portia. Gather resources, craft machines, grow crops, befriend the locals, and defend Sandrock from monsters and sandstorms in this cozy life-sim RPG.",
-      "category": "game",
-      "platforms": [
-        "PC",
-        "Epic Games Store"
-      ],
-      "currentPrice": "0",
-      "url": "https://www.gamerpower.com/my-time-at-sandrock-epic-games-giveaway",
-      "imageUrl": "https://www.gamerpower.com/offers/1b/6b24080c80934.jpg",
-      "startsAt": "2026-12-17T11:06:42.000Z",
-      "endsAt": "2026-12-18T00:00:00.000Z",
-      "source": "GamerPower",
-      "sourceUrl": "https://www.gamerpower.com/my-time-at-sandrock-epic-games-giveaway",
-      "fetchedAt": "2026-12-17T18:00:24.278Z"
-    },
-    "queuedAt": "2026-12-17T18:00:24.278Z",
-    "status": "sending"
   }
 ]
