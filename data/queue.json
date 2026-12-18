@@ -47,5 +47,53 @@
     },
     "queuedAt": "2026-12-18T15:00:23.650Z",
     "status": "queued"
+  },
+  {
+    "key": "83299a95e7bd5f340cc938f0b35e770be62997767536e14970e9e404dad4edde",
+    "channelId": "free-games",
+    "offer": {
+      "id": "gamerpower:3896",
+      "title": "Vampire Party (Steam) Giveaway",
+      "description": "The Vampire Survivors folks are throwing a party! Vampire Party is free to keep on Steam for 48 hours, until December 20. Up to 4 players throw rocks at each other in this surreal party game from poncle, with online and split-screen chaos.",
+      "category": "game",
+      "platforms": [
+        "PC",
+        "Steam"
+      ],
+      "currentPrice": "0",
+      "url": "https://www.gamerpower.com/vampire-party-steam-giveaway",
+      "imageUrl": "https://www.gamerpower.com/offers/1b/6b256a77eb1bf.jpg",
+      "startsAt": "2026-12-18T12:18:18.000Z",
+      "endsAt": "2026-12-20T00:00:00.000Z",
+      "source": "GamerPower",
+      "sourceUrl": "https://www.gamerpower.com/vampire-party-steam-giveaway",
+      "fetchedAt": "2026-12-18T18:00:33.079Z"
+    },
+    "queuedAt": "2026-12-18T18:00:33.079Z",
+    "status": "queued"
+  },
+  {
+    "key": "8610aba26a1026c4bb25be3590bf4669ce956e61317b7c8b88dd41c1edfae0c4",
+    "channelId": "free-games",
+    "offer": {
+      "id": "gamerpower:3895",
+      "title": "PlateUp! (Epic Games) Giveaway",
+      "description": "PlateUp! is today's Epic holiday mystery game, and it's free to keep on the Epic Games Store for the next 24 hours. Run a restaurant solo or with up to three friends..",
+      "category": "game",
+      "platforms": [
+        "PC",
+        "Epic Games Store"
+      ],
+      "currentPrice": "0",
+      "url": "https://www.gamerpower.com/plateup-epic-games-giveaway",
+      "imageUrl": "https://www.gamerpower.com/offers/1b/6b255922cf6b2.jpg",
+      "startsAt": "2026-12-18T11:04:07.000Z",
+      "endsAt": "2026-12-19T00:00:00.000Z",
+      "source": "GamerPower",
+      "sourceUrl": "https://www.gamerpower.com/plateup-epic-games-giveaway",
+      "fetchedAt": "2026-12-18T18:00:33.079Z"
+    },
+    "queuedAt": "2026-12-18T18:00:33.079Z",
+    "status": "queued"
   }
 ]
