@@ -23,30 +23,5 @@
     },
     "queuedAt": "2026-12-02T15:00:21.680Z",
     "status": "uncertain"
-  },
-  {
-    "key": "17bf857fe0fd52eca16ba3e316d8b2fbb28551a1ce4eadc33017e47069eebf02",
-    "channelId": "free-games",
-    "offer": {
-      "id": "gamerpower:3889",
-      "title": "The Dark Meadow (Mobile) Giveaway",
-      "description": "The Dark Meadow is free until December 24 on the Epic Games Store App for Android and iOS. Explore the ruins of Montclair Hospital with a crossbow and sword in this dark fairytale game from Phosphor Games. Note: May not be available in all regions.",
-      "category": "game",
-      "platforms": [
-        "Epic Games Store",
-        "Android",
-        "iOS"
-      ],
-      "currentPrice": "0",
-      "url": "https://www.gamerpower.com/the-dark-meadow-mobile-giveaway",
-      "imageUrl": "https://www.gamerpower.com/offers/1b/6b24205b9fe59.jpg",
-      "startsAt": "2026-12-17T12:48:11.000Z",
-      "endsAt": "2026-12-24T00:00:00.000Z",
-      "source": "GamerPower",
-      "sourceUrl": "https://www.gamerpower.com/the-dark-meadow-mobile-giveaway",
-      "fetchedAt": "2026-12-17T21:00:22.158Z"
-    },
-    "queuedAt": "2026-12-17T21:00:22.158Z",
-    "status": "sending"
   }
 ]
