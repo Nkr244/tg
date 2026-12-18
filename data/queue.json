@@ -71,29 +71,5 @@
     },
     "queuedAt": "2026-12-18T18:00:33.079Z",
     "status": "queued"
-  },
-  {
-    "key": "8610aba26a1026c4bb25be3590bf4669ce956e61317b7c8b88dd41c1edfae0c4",
-    "channelId": "free-games",
-    "offer": {
-      "id": "gamerpower:3895",
-      "title": "PlateUp! (Epic Games) Giveaway",
-      "description": "PlateUp! is today's Epic holiday mystery game, and it's free to keep on the Epic Games Store for the next 24 hours. Run a restaurant solo or with up to three friends..",
-      "category": "game",
-      "platforms": [
-        "PC",
-        "Epic Games Store"
-      ],
-      "currentPrice": "0",
-      "url": "https://www.gamerpower.com/plateup-epic-games-giveaway",
-      "imageUrl": "https://www.gamerpower.com/offers/1b/6b255922cf6b2.jpg",
-      "startsAt": "2026-12-18T11:04:07.000Z",
-      "endsAt": "2026-12-19T00:00:00.000Z",
-      "source": "GamerPower",
-      "sourceUrl": "https://www.gamerpower.com/plateup-epic-games-giveaway",
-      "fetchedAt": "2026-12-18T18:00:33.079Z"
-    },
-    "queuedAt": "2026-12-18T18:00:33.079Z",
-    "status": "sending"
   }
 ]
