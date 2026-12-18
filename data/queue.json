@@ -47,29 +47,5 @@
     },
     "queuedAt": "2026-12-18T15:00:23.650Z",
     "status": "queued"
-  },
-  {
-    "key": "93870107d2bf60deb5d83d359207bae61c2a059a3cf864e9d5ead99c5100748e",
-    "channelId": "free-games",
-    "offer": {
-      "id": "gamerpower:2994",
-      "title": "Breathedge (Steam) Key Giveaway",
-      "description": "Let’s explore space! Fanatical is back with another cool Steam giveaway! Claim free Steam keys for Breathedge! Breathedge is an engaging space survival adventure game that lets you craft tools, pilot vehicles, and even take control of space stations. Check it out!",
-      "category": "game",
-      "platforms": [
-        "PC",
-        "Steam"
-      ],
-      "currentPrice": "0",
-      "url": "https://www.gamerpower.com/breathedge-steam-key-giveaway",
-      "imageUrl": "https://www.gamerpower.com/offers/1b/6747512096284.jpg",
-      "startsAt": "2026-12-18T09:00:56.000Z",
-      "endsAt": "2026-12-19T00:00:00.000Z",
-      "source": "GamerPower",
-      "sourceUrl": "https://www.gamerpower.com/breathedge-steam-key-giveaway",
-      "fetchedAt": "2026-12-18T15:00:23.650Z"
-    },
-    "queuedAt": "2026-12-18T15:00:23.650Z",
-    "status": "sending"
   }
 ]
