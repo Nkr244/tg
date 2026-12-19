@@ -1130,5 +1130,29 @@
     "messageId": 49,
     "sentAt": "2026-12-19T12:00:30.131Z",
     "shortsText": "Shorts: Circle Empires\nИсточник: https://www.gamerpower.com/circle-empires-gog-giveaway\nПрямая ссылка: https://www.gamerpower.com/circle-empires-gog-giveaway\nСрок по источнику: 2026-12-21; точное время проверьте на странице акции.\nПост: https://t.me/halyava_exe_hub/49\n\nПромпт для Gemini: Создай вертикальный ролик 9:16 длительностью около 10 секунд в стиле ретро-терминала Халява.exe. Используй только собственную пиксельную графику, фон #0B0E13, акценты #39FF88 и #FFCC00, текст #F5F5F5. Без чужого геймплея, логотипов игр, платной музыки и резких вспышек. Чёткий крупный текст для телефона. Не добавляй фактов, которых нет ниже.\n0–3 с: крупно «Circle Empires».\n3–7 с: «можно забрать бесплатно».\n7–10 с: «Ссылка в канале · Запусти халяву».\nРусская озвучка: «Circle Empires: можно забрать бесплатно. Ссылка — в Халява.exe.»\nЭкранный текст: «Circle Empires» / «можно забрать бесплатно» / «Халява.exe».\nЗаголовок: Circle Empires — можно забрать бесплатно | Халява.exe\nОписание: можно забрать бесплатно. Условия и ссылка: https://t.me/halyava_exe_hub/49. Срок по источнику: 2026-12-21; точное время проверьте на странице акции.\n#ХаляваExe #Бесплатно #Игры #Программы"
+  },
+  {
+    "key": "f614416c437d58a15448fdd209f4cb73581ed92c18d5d4198bd8b768dfefb857",
+    "channelId": "free-games",
+    "offer": {
+      "id": "gamerpower:3899",
+      "title": "1000xRESIST (Epic Games) Giveaway",
+      "description": "1000xRESIST is today's Epic mystery game, and it's free to keep for the next 24 hours. You play Watcher, serving the immortal ALLMOTHER in an underground society built after an alien disease wiped out humanity.",
+      "category": "game",
+      "platforms": [
+        "PC",
+        "Epic Games Store"
+      ],
+      "currentPrice": "0",
+      "url": "https://www.gamerpower.com/1000xresist-epic-games-giveaway",
+      "imageUrl": "https://www.gamerpower.com/offers/1b/6b26ab3809a03.jpg",
+      "startsAt": "2026-12-19T11:06:03.000Z",
+      "endsAt": "2026-12-20T00:00:00.000Z",
+      "source": "GamerPower",
+      "sourceUrl": "https://www.gamerpower.com/1000xresist-epic-games-giveaway",
+      "fetchedAt": "2026-12-19T18:00:40.002Z"
+    },
+    "messageId": 50,
+    "sentAt": "2026-12-19T18:00:45.292Z"
   }
 ]
