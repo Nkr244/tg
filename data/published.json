@@ -1080,5 +1080,30 @@
     },
     "messageId": 47,
     "sentAt": "2026-12-18T18:00:37.765Z"
+  },
+  {
+    "key": "83299a95e7bd5f340cc938f0b35e770be62997767536e14970e9e404dad4edde",
+    "channelId": "free-games",
+    "offer": {
+      "id": "gamerpower:3896",
+      "title": "Vampire Party (Steam) Giveaway",
+      "description": "The Vampire Survivors folks are throwing a party! Vampire Party is free to keep on Steam for 48 hours, until December 20. Up to 4 players throw rocks at each other in this surreal party game from poncle, with online and split-screen chaos.",
+      "category": "game",
+      "platforms": [
+        "PC",
+        "Steam"
+      ],
+      "currentPrice": "0",
+      "url": "https://www.gamerpower.com/vampire-party-steam-giveaway",
+      "imageUrl": "https://www.gamerpower.com/offers/1b/6b256a77eb1bf.jpg",
+      "startsAt": "2026-12-18T12:18:18.000Z",
+      "endsAt": "2026-12-20T00:00:00.000Z",
+      "source": "GamerPower",
+      "sourceUrl": "https://www.gamerpower.com/vampire-party-steam-giveaway",
+      "fetchedAt": "2026-12-18T18:00:33.079Z"
+    },
+    "messageId": 48,
+    "sentAt": "2026-12-19T06:00:29.655Z",
+    "shortsText": "Shorts: Vampire Party\nИсточник: https://www.gamerpower.com/vampire-party-steam-giveaway\nПрямая ссылка: https://www.gamerpower.com/vampire-party-steam-giveaway\nСрок по источнику: 2026-12-20; точное время проверьте на странице акции.\nПост: https://t.me/halyava_exe_hub/48\n\nПромпт для Gemini: Создай вертикальный ролик 9:16 длительностью около 10 секунд в стиле ретро-терминала Халява.exe. Используй только собственную пиксельную графику, фон #0B0E13, акценты #39FF88 и #FFCC00, текст #F5F5F5. Без чужого геймплея, логотипов игр, платной музыки и резких вспышек. Чёткий крупный текст для телефона. Не добавляй фактов, которых нет ниже.\n0–3 с: крупно «Vampire Party».\n3–7 с: «можно забрать бесплатно».\n7–10 с: «Ссылка в канале · Запусти халяву».\nРусская озвучка: «Vampire Party: можно забрать бесплатно. Ссылка — в Халява.exe.»\nЭкранный текст: «Vampire Party» / «можно забрать бесплатно» / «Халява.exe».\nЗаголовок: Vampire Party — можно забрать бесплатно | Халява.exe\nОписание: можно забрать бесплатно. Условия и ссылка: https://t.me/halyava_exe_hub/48. Срок по источнику: 2026-12-20; точное время проверьте на странице акции.\n#ХаляваExe #Бесплатно #Игры #Программы"
   }
 ]
