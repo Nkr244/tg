@@ -1154,5 +1154,30 @@
     },
     "messageId": 50,
     "sentAt": "2026-12-19T18:00:45.292Z"
+  },
+  {
+    "key": "5d148e82c353d642a7c2e43b53e57d86f1c12e7634f2a474023b89924b41ca08",
+    "channelId": "free-games",
+    "offer": {
+      "id": "gamerpower:3900",
+      "title": "Bebok Invasion (Xbox) Giveaway",
+      "description": "The beboks are invading, and you're humanity's last hope. Bebok Invasion is free to keep on the Xbox store right now. Blast through 54 levels of this fast-paced retro shooter, wall-jumping and dashing past waves of mischievous aliens. Xbox Play Anywhere, so it works on PC and Xbox.",
+      "category": "game",
+      "platforms": [
+        "PC",
+        "Xbox Series X|S",
+        "Xbox One"
+      ],
+      "currentPrice": "0",
+      "url": "https://www.gamerpower.com/bebok-invasion-xbox-giveaway",
+      "imageUrl": "https://www.gamerpower.com/offers/1b/6b27162120ac1.jpg",
+      "startsAt": "2026-12-19T18:55:28.000Z",
+      "source": "GamerPower",
+      "sourceUrl": "https://www.gamerpower.com/bebok-invasion-xbox-giveaway",
+      "fetchedAt": "2026-12-20T03:00:22.779Z"
+    },
+    "messageId": 51,
+    "sentAt": "2026-12-20T06:00:33.831Z",
+    "shortsText": "Shorts: Bebok Invasion (Xbox)\nИсточник: https://www.gamerpower.com/bebok-invasion-xbox-giveaway\nПрямая ссылка: https://www.gamerpower.com/bebok-invasion-xbox-giveaway\nСрок окончания не указан.\nПост: https://t.me/halyava_exe_hub/51\n\nПромпт для Gemini: Создай вертикальный ролик 9:16 длительностью около 10 секунд в стиле ретро-терминала Халява.exe. Используй только собственную пиксельную графику, фон #0B0E13, акценты #39FF88 и #FFCC00, текст #F5F5F5. Без чужого геймплея, логотипов игр, платной музыки и резких вспышек. Чёткий крупный текст для телефона. Не добавляй фактов, которых нет ниже.\n0–3 с: крупно «Bebok Invasion (Xbox)».\n3–7 с: «можно забрать бесплатно».\n7–10 с: «Ссылка в канале · Запусти халяву».\nРусская озвучка: «Bebok Invasion (Xbox): можно забрать бесплатно. Ссылка — в Халява.exe.»\nЭкранный текст: «Bebok Invasion (Xbox)» / «можно забрать бесплатно» / «Халява.exe».\nЗаголовок: Bebok Invasion (Xbox) — можно забрать бесплатно | Халява.exe\nОписание: можно забрать бесплатно. Условия и ссылка: https://t.me/halyava_exe_hub/51. Срок окончания не указан.\n#ХаляваExe #Бесплатно #Игры #Программы"
   }
 ]

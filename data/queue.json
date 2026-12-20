@@ -23,29 +23,5 @@
     },
     "queuedAt": "2026-12-02T15:00:21.680Z",
     "status": "uncertain"
-  },
-  {
-    "key": "5d148e82c353d642a7c2e43b53e57d86f1c12e7634f2a474023b89924b41ca08",
-    "channelId": "free-games",
-    "offer": {
-      "id": "gamerpower:3900",
-      "title": "Bebok Invasion (Xbox) Giveaway",
-      "description": "The beboks are invading, and you're humanity's last hope. Bebok Invasion is free to keep on the Xbox store right now. Blast through 54 levels of this fast-paced retro shooter, wall-jumping and dashing past waves of mischievous aliens. Xbox Play Anywhere, so it works on PC and Xbox.",
-      "category": "game",
-      "platforms": [
-        "PC",
-        "Xbox Series X|S",
-        "Xbox One"
-      ],
-      "currentPrice": "0",
-      "url": "https://www.gamerpower.com/bebok-invasion-xbox-giveaway",
-      "imageUrl": "https://www.gamerpower.com/offers/1b/6b27162120ac1.jpg",
-      "startsAt": "2026-12-19T18:55:28.000Z",
-      "source": "GamerPower",
-      "sourceUrl": "https://www.gamerpower.com/bebok-invasion-xbox-giveaway",
-      "fetchedAt": "2026-12-20T03:00:22.779Z"
-    },
-    "queuedAt": "2026-12-20T03:00:22.779Z",
-    "status": "sending"
   }
 ]
