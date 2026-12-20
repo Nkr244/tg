@@ -23,28 +23,5 @@
     },
     "queuedAt": "2026-12-02T15:00:21.680Z",
     "status": "uncertain"
-  },
-  {
-    "key": "e3dabe43269d2753a3c661b020239f82cec74472dd11575e4bf2a5ec09fef692",
-    "channelId": "free-games",
-    "offer": {
-      "id": "gamerpower:3898",
-      "title": "Town of illustive (STOVE) Giveaway",
-      "description": "A town that only appears on Halloween night is waiting. Town of illustive is free to keep on STOVE until December 20. Play as Jenet, a transfer student who takes a dare and gets pulled into the town's legends in this mystery puzzle RPG.",
-      "category": "game",
-      "platforms": [
-        "PC"
-      ],
-      "currentPrice": "0",
-      "url": "https://www.gamerpower.com/town-of-illustive-stove-giveaway",
-      "imageUrl": "https://www.gamerpower.com/offers/1b/6b26a318536cc.jpg",
-      "startsAt": "2026-12-19T11:00:47.000Z",
-      "endsAt": "2026-12-20T00:00:00.000Z",
-      "source": "GamerPower",
-      "sourceUrl": "https://www.gamerpower.com/town-of-illustive-stove-giveaway",
-      "fetchedAt": "2026-12-19T18:00:40.002Z"
-    },
-    "queuedAt": "2026-12-19T18:00:40.002Z",
-    "status": "queued"
   }
 ]
