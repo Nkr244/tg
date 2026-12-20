@@ -23,5 +23,29 @@
     },
     "queuedAt": "2026-12-02T15:00:21.680Z",
     "status": "uncertain"
+  },
+  {
+    "key": "069adf496d9a3bea25bdffdc11f3c00a1294be786ca721c26057bf79f0194817",
+    "channelId": "free-games",
+    "offer": {
+      "id": "gamerpower:3901",
+      "title": "Graveyard Keeper (Epic Games) Giveaway",
+      "description": "Running a medieval graveyard sounds peaceful until the bodies start piling up. Graveyard Keeper is free on the Epic Games Store for 24 hours, and it's a management sim where you build up your cemetery, gather resources, craft items and explore dungeons. Don´t miss it!",
+      "category": "game",
+      "platforms": [
+        "PC",
+        "Epic Games Store"
+      ],
+      "currentPrice": "0",
+      "url": "https://www.gamerpower.com/graveyard-keeper-epic-games-giveaway",
+      "imageUrl": "https://www.gamerpower.com/offers/1b/6b27fc3faeadd.jpg",
+      "startsAt": "2026-12-20T11:04:38.000Z",
+      "endsAt": "2026-12-21T00:00:00.000Z",
+      "source": "GamerPower",
+      "sourceUrl": "https://www.gamerpower.com/graveyard-keeper-epic-games-giveaway",
+      "fetchedAt": "2026-12-20T18:00:24.219Z"
+    },
+    "queuedAt": "2026-12-20T18:00:24.219Z",
+    "status": "queued"
   }
 ]
