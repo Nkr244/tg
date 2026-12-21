@@ -23,5 +23,29 @@
     },
     "queuedAt": "2026-12-02T15:00:21.680Z",
     "status": "uncertain"
+  },
+  {
+    "key": "79aae79ecf9452463b8f854a49697f1f1f9f8b8fd4f81c9c8190ce60ba6ff028",
+    "channelId": "free-games",
+    "offer": {
+      "id": "gamerpower:3902",
+      "title": "Demonic Mahjong (Epic Games) Giveaway",
+      "description": "Mahjong, but make it roguelike! Demonic Mahjong is free on the Epic Games Store for 24 hours, so grab it before tomorrow. Build your hand tile by tile, stack spirit allies and relics and try to outscore the bosses waiting at the end of each run.",
+      "category": "game",
+      "platforms": [
+        "PC",
+        "Epic Games Store"
+      ],
+      "currentPrice": "0",
+      "url": "https://www.gamerpower.com/demonic-mahjong-epic-games-giveaway",
+      "imageUrl": "https://www.gamerpower.com/offers/1b/6b294df24ad5d.jpg",
+      "startsAt": "2026-12-21T11:05:13.000Z",
+      "endsAt": "2026-12-22T00:00:00.000Z",
+      "source": "GamerPower",
+      "sourceUrl": "https://www.gamerpower.com/demonic-mahjong-epic-games-giveaway",
+      "fetchedAt": "2026-12-21T18:00:27.535Z"
+    },
+    "queuedAt": "2026-12-21T18:00:27.535Z",
+    "status": "queued"
   }
 ]
