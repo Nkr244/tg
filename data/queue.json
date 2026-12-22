@@ -23,29 +23,5 @@
     },
     "queuedAt": "2026-12-02T15:00:21.680Z",
     "status": "uncertain"
-  },
-  {
-    "key": "131090317492d1a97ddebbc27a394b801441d6f947e5b2cd999cc6e29a7e7ddf",
-    "channelId": "free-games",
-    "offer": {
-      "id": "gamerpower:3906",
-      "title": "Dungeon Clawler (Epic Games) Giveaway",
-      "description": "Dungeon Clawler is free on the Epic Games Store for 24 hours, so grab it before the offer ends. Dungeon Clawler is a roguelike deckbuilder built around a claw machine. Fight through dungeons by grabbing your attacks and items with the claw and hoping the machine is feeling generous.",
-      "category": "game",
-      "platforms": [
-        "PC",
-        "Epic Games Store"
-      ],
-      "currentPrice": "0",
-      "url": "https://www.gamerpower.com/dungeon-clawler-epic-games-giveaway",
-      "imageUrl": "https://www.gamerpower.com/offers/1b/6b2a9f4876bde.jpg",
-      "startsAt": "2026-12-22T11:05:02.000Z",
-      "endsAt": "2026-12-23T00:00:00.000Z",
-      "source": "GamerPower",
-      "sourceUrl": "https://www.gamerpower.com/dungeon-clawler-epic-games-giveaway",
-      "fetchedAt": "2026-12-22T18:00:26.192Z"
-    },
-    "queuedAt": "2026-12-22T18:00:26.192Z",
-    "status": "sending"
   }
 ]
