@@ -23,5 +23,29 @@
     },
     "queuedAt": "2026-12-02T15:00:21.680Z",
     "status": "uncertain"
+  },
+  {
+    "key": "7ddd4550cb91853afce429ec30d72fe67c465a357d3db7015b65ffa5d13da166",
+    "channelId": "free-games",
+    "offer": {
+      "id": "gamerpower:3907",
+      "title": "Fortune Seller (Epic Games) Giveaway",
+      "description": "Fortune Seller is Epic's mystery game for today, and it's free to claim for the next 24 hours. You run a dusty antique shop with a mountain of debt and rent that rises every week. Miss a payment and the shop is done, so every sale counts.",
+      "category": "game",
+      "platforms": [
+        "PC",
+        "Epic Games Store"
+      ],
+      "currentPrice": "0",
+      "url": "https://www.gamerpower.com/fortune-seller-epic-games-giveaway",
+      "imageUrl": "https://www.gamerpower.com/offers/1b/6b2bf0e2338ad.jpg",
+      "startsAt": "2026-12-23T11:04:56.000Z",
+      "endsAt": "2026-12-24T00:00:00.000Z",
+      "source": "GamerPower",
+      "sourceUrl": "https://www.gamerpower.com/fortune-seller-epic-games-giveaway",
+      "fetchedAt": "2026-12-23T18:00:28.681Z"
+    },
+    "queuedAt": "2026-12-23T18:00:28.681Z",
+    "status": "queued"
   }
 ]
