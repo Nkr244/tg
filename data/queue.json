@@ -72,29 +72,5 @@
     },
     "queuedAt": "2026-12-24T18:00:26.770Z",
     "status": "queued"
-  },
-  {
-    "key": "d17cfd1302e262295d45fb2dfa94ec70e101fa1be33066780010a911ac3bdccc",
-    "channelId": "free-games",
-    "offer": {
-      "id": "gamerpower:3908",
-      "title": "Sea of Stars: Sunset Edition (Epic Games) Giveaway",
-      "description": "Sea of Stars: Sunset Edition is free on the Epic Games Store for 24 hours, so grab it and keep it in your library. Sea of Stars: Sunset Edition brings you a turn-based RPG inspired by the classics, following two Children of the Solstice as they combine sun and moon magic against the Fleshmancer's creations.",
-      "category": "game",
-      "platforms": [
-        "PC",
-        "Epic Games Store"
-      ],
-      "currentPrice": "0",
-      "url": "https://www.gamerpower.com/sea-of-stars-sunset-edition-epic-games-giveaway",
-      "imageUrl": "https://www.gamerpower.com/offers/1b/6b2d42b0af04d.jpg",
-      "startsAt": "2026-12-24T11:06:26.000Z",
-      "endsAt": "2026-12-25T00:00:00.000Z",
-      "source": "GamerPower",
-      "sourceUrl": "https://www.gamerpower.com/sea-of-stars-sunset-edition-epic-games-giveaway",
-      "fetchedAt": "2026-12-24T18:00:26.770Z"
-    },
-    "queuedAt": "2026-12-24T18:00:26.770Z",
-    "status": "sending"
   }
 ]
