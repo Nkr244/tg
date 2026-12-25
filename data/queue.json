@@ -220,5 +220,199 @@
     },
     "queuedAt": "2026-12-25T15:00:25.841Z",
     "status": "queued"
+  },
+  {
+    "key": "94debf17d9d338157a71ff7880562b31b10d7ca7016fda00a2c98139e8602a16",
+    "channelId": "free-games",
+    "offer": {
+      "id": "gamerpower:3183",
+      "title": "DEATHLOOP (Epic Games) Giveaway",
+      "description": "Are you ready to brake the loop? Score DEATHLOOP for free on Epic Games Store! DEATHLOOP is a popular first person shooter from Arkane Lyon, the studio behind Dishonored.",
+      "category": "game",
+      "platforms": [
+        "PC",
+        "Epic Games Store"
+      ],
+      "currentPrice": "0",
+      "url": "https://www.gamerpower.com/deathloop-epic-games-giveaway",
+      "imageUrl": "https://www.gamerpower.com/offers/1b/6841b32328955.jpg",
+      "startsAt": "2026-12-25T11:01:00.000Z",
+      "endsAt": "2026-12-26T00:00:00.000Z",
+      "source": "GamerPower",
+      "sourceUrl": "https://www.gamerpower.com/deathloop-epic-games-giveaway",
+      "fetchedAt": "2026-12-25T18:00:22.281Z"
+    },
+    "queuedAt": "2026-12-25T18:00:22.281Z",
+    "status": "queued"
+  },
+  {
+    "key": "b984b3491f341757559aaea8faa009517ce64bca19aa95ea22e1694e70a3844c",
+    "channelId": "free-games",
+    "offer": {
+      "id": "gamerpower:3910",
+      "title": "Memoria (GOG) Giveaway",
+      "description": "Memoria is free on GOG right now, DRM-free to keep. Memoria is a point-and-click fantasy adventure set in The Dark Eye universe, following two heroes separated by 500 years.",
+      "category": "game",
+      "platforms": [
+        "PC",
+        "GOG"
+      ],
+      "currentPrice": "0",
+      "url": "https://www.gamerpower.com/memoria-gog-giveaway",
+      "imageUrl": "https://www.gamerpower.com/offers/1b/6b2e7f484d570.jpg",
+      "startsAt": "2026-12-25T09:38:18.000Z",
+      "endsAt": "2026-12-28T00:00:00.000Z",
+      "source": "GamerPower",
+      "sourceUrl": "https://www.gamerpower.com/memoria-gog-giveaway",
+      "fetchedAt": "2026-12-25T18:00:22.281Z"
+    },
+    "queuedAt": "2026-12-25T18:00:22.281Z",
+    "status": "queued"
+  },
+  {
+    "key": "f53b499f30abf73796673d65120c706bd2a8f3f74aebbca4201be527979a40ba",
+    "channelId": "free-games",
+    "offer": {
+      "id": "gamerpower:3913",
+      "title": "Hotdog Killer (Itch.io) Giveaway",
+      "description": "Hotdog Killer is exactly as silly as it sounds. It's free on itch.io right now, so grab the full game while the sale lasts. A weird little indie to add to the pile.",
+      "category": "game",
+      "platforms": [
+        "PC",
+        "Itch.io"
+      ],
+      "currentPrice": "0",
+      "url": "https://www.gamerpower.com/hotdog-killer-itch-io-giveaway",
+      "imageUrl": "https://www.gamerpower.com/offers/1b/6b2e83d619786.jpg",
+      "startsAt": "2026-12-25T09:37:18.000Z",
+      "endsAt": "2027-01-01T00:00:00.000Z",
+      "source": "GamerPower",
+      "sourceUrl": "https://www.gamerpower.com/hotdog-killer-itch-io-giveaway",
+      "fetchedAt": "2026-12-25T18:00:22.281Z"
+    },
+    "queuedAt": "2026-12-25T18:00:22.281Z",
+    "status": "queued"
+  },
+  {
+    "key": "ab9fc3384012a8b51bafeff21753d6261b7e3eaef0be713120cfcdaa24ac1be4",
+    "channelId": "free-games",
+    "offer": {
+      "id": "gamerpower:3914",
+      "title": "Labyrinthine Dreams (Itch.io) Giveaway",
+      "description": "Labyrinthine Dreams is a puzzle adventure through Beth's dreams and nightmares. It's free on itch.io during the winter sale. Work through the mazes and figure out what's haunting her.",
+      "category": "game",
+      "platforms": [
+        "PC",
+        "Itch.io"
+      ],
+      "currentPrice": "0",
+      "url": "https://www.gamerpower.com/labyrinthine-dreams-itch-io-giveaway",
+      "imageUrl": "https://www.gamerpower.com/offers/1b/6b2e85f969f1b.jpg",
+      "startsAt": "2026-12-25T09:37:18.000Z",
+      "endsAt": "2027-01-05T00:00:00.000Z",
+      "source": "GamerPower",
+      "sourceUrl": "https://www.gamerpower.com/labyrinthine-dreams-itch-io-giveaway",
+      "fetchedAt": "2026-12-25T18:00:22.281Z"
+    },
+    "queuedAt": "2026-12-25T18:00:22.281Z",
+    "status": "queued"
+  },
+  {
+    "key": "1fb6691d033947cc62099f2a17729c07b9c2f926f42e5ae6bdda70b2a903c03d",
+    "channelId": "free-games",
+    "offer": {
+      "id": "gamerpower:3912",
+      "title": "What Happened to Squad 7 (Itch.io) Giveaway",
+      "description": "What Happened to Squad 7 is a short indie horror mystery about a squad that vanished. It's free on itch.io during the winter sale. Dig into what happened to them — if you dare.",
+      "category": "game",
+      "platforms": [
+        "PC",
+        "Itch.io"
+      ],
+      "currentPrice": "0",
+      "url": "https://www.gamerpower.com/what-happened-to-squad-7-itch-io-giveaway",
+      "imageUrl": "https://www.gamerpower.com/offers/1b/6b2e829d24553.jpg",
+      "startsAt": "2026-12-25T08:37:00.000Z",
+      "endsAt": "2027-01-05T00:00:00.000Z",
+      "source": "GamerPower",
+      "sourceUrl": "https://www.gamerpower.com/what-happened-to-squad-7-itch-io-giveaway",
+      "fetchedAt": "2026-12-25T18:00:22.281Z"
+    },
+    "queuedAt": "2026-12-25T18:00:22.281Z",
+    "status": "queued"
+  },
+  {
+    "key": "995bdd1738abce8c528e60426014b5bc6fdb2c9c1f056cb96dba29ae4cbb4ffa",
+    "channelId": "free-games",
+    "offer": {
+      "id": "gamerpower:3911",
+      "title": "Easy as Pi (Itch.io) Giveaway",
+      "description": "Easy as Pi is a tiny puzzle game about... pi, obviously. It's free on itch.io during the winter sale, down from $3.14 because of course it is. A short, silly one to add to the library.",
+      "category": "game",
+      "platforms": [
+        "PC",
+        "Itch.io"
+      ],
+      "currentPrice": "0",
+      "url": "https://www.gamerpower.com/easy-as-pi-itch-io-giveaway",
+      "imageUrl": "https://www.gamerpower.com/offers/1b/6b2e80da49f74.jpg",
+      "startsAt": "2026-12-23T09:42:34.000Z",
+      "endsAt": "2027-01-05T00:00:00.000Z",
+      "source": "GamerPower",
+      "sourceUrl": "https://www.gamerpower.com/easy-as-pi-itch-io-giveaway",
+      "fetchedAt": "2026-12-25T18:00:22.281Z"
+    },
+    "queuedAt": "2026-12-25T18:00:22.281Z",
+    "status": "queued"
+  },
+  {
+    "key": "519d95e98632db31a0a8f599b0e31e387f9aa138b8d8ee35ef3f8d166a1a1041",
+    "channelId": "free-games",
+    "offer": {
+      "id": "gamerpower:3096",
+      "title": "Madness Inside (itch.io) Giveaway",
+      "description": "Download Madness Inside for free on Itch.io! Madness Inside is an indie psychological walking simulator where you explore a psychiatric hospital.",
+      "category": "game",
+      "platforms": [
+        "PC",
+        "Itch.io",
+        "DRM-Free"
+      ],
+      "currentPrice": "0",
+      "url": "https://www.gamerpower.com/madness-inside-itch-io-giveaway",
+      "imageUrl": "https://www.gamerpower.com/offers/1b/67c76007697b3.jpg",
+      "startsAt": "2026-12-23T09:03:43.000Z",
+      "endsAt": "2026-12-31T00:00:00.000Z",
+      "source": "GamerPower",
+      "sourceUrl": "https://www.gamerpower.com/madness-inside-itch-io-giveaway",
+      "fetchedAt": "2026-12-25T18:00:22.281Z"
+    },
+    "queuedAt": "2026-12-25T18:00:22.281Z",
+    "status": "queued"
+  },
+  {
+    "key": "80b8b904c60fb910b5896a3806b837f80123e3d0c033f9b7e695a475f4a2cd53",
+    "channelId": "free-games",
+    "offer": {
+      "id": "gamerpower:3386",
+      "title": "Maze Burrow (itch.io) Giveaway",
+      "description": "It’s time to fight back against the moles! Grab Maze Burrow for free on itch.io. Maze Burrow is a indie Sokoban-inspired puzzle game that involves pushing and pulling blocks.",
+      "category": "game",
+      "platforms": [
+        "PC",
+        "Itch.io",
+        "DRM-Free"
+      ],
+      "currentPrice": "0",
+      "url": "https://www.gamerpower.com/maze-burrow-itch-io-giveaway",
+      "imageUrl": "https://www.gamerpower.com/offers/1b/69299d3b3bc10.jpg",
+      "startsAt": "2026-12-23T08:01:47.000Z",
+      "endsAt": "2027-01-05T00:00:00.000Z",
+      "source": "GamerPower",
+      "sourceUrl": "https://www.gamerpower.com/maze-burrow-itch-io-giveaway",
+      "fetchedAt": "2026-12-25T18:00:22.281Z"
+    },
+    "queuedAt": "2026-12-25T18:00:22.281Z",
+    "status": "queued"
   }
 ]
