@@ -47,5 +47,203 @@
     },
     "queuedAt": "2026-12-23T18:00:28.681Z",
     "status": "uncertain"
+  },
+  {
+    "key": "77e5210bd0a355c6e836ee34392d110a73dc720a82271125bdce494046cc8e2c",
+    "channelId": "free-games",
+    "offer": {
+      "id": "gamerpower:819",
+      "title": "Exit Limbo: Opening (IndieGala) Giveaway",
+      "description": "Score Exit Limbo: Opening for free via IndieGala! Exit Limbo: Opening is a retro side-scrolling beat ’em up with great graphics! Check it out!",
+      "category": "game",
+      "platforms": [
+        "PC",
+        "DRM-Free"
+      ],
+      "currentPrice": "0",
+      "url": "https://www.gamerpower.com/exit-limbo-opening-pc",
+      "imageUrl": "https://www.gamerpower.com/offers/1b/6079878af2b57.jpg",
+      "startsAt": "2026-12-25T08:36:43.000Z",
+      "source": "GamerPower",
+      "sourceUrl": "https://www.gamerpower.com/exit-limbo-opening-pc",
+      "fetchedAt": "2026-12-25T15:00:25.841Z"
+    },
+    "queuedAt": "2026-12-25T15:00:25.841Z",
+    "status": "queued"
+  },
+  {
+    "key": "47cf69acdb573807c51cf55395a8c98b77fda008a2cc1c4bf3560c0c1be8c6d3",
+    "channelId": "free-games",
+    "offer": {
+      "id": "gamerpower:3697",
+      "title": "NIGHTBELL (Itch.io) Giveaway",
+      "description": "Download NIGHTBELL for free on Itch.io until December 31 2026. NIGHTBELL is a 3d first person game with a creepy atmosphere. Check it out.",
+      "category": "game",
+      "platforms": [
+        "PC",
+        "Itch.io",
+        "DRM-Free"
+      ],
+      "currentPrice": "0",
+      "url": "https://www.gamerpower.com/nightbell-itch-io-giveaway",
+      "imageUrl": "https://www.gamerpower.com/offers/1b/6a456f543d3c9.jpg",
+      "startsAt": "2026-12-23T15:49:40.000Z",
+      "endsAt": "2026-12-31T00:00:00.000Z",
+      "source": "GamerPower",
+      "sourceUrl": "https://www.gamerpower.com/nightbell-itch-io-giveaway",
+      "fetchedAt": "2026-12-25T15:00:25.841Z"
+    },
+    "queuedAt": "2026-12-25T15:00:25.841Z",
+    "status": "queued"
+  },
+  {
+    "key": "8f31fcd351b0e491fbb7858485c35ea60bf6d9b364871f0e12bcdae2cb81e757",
+    "channelId": "free-games",
+    "offer": {
+      "id": "gamerpower:3676",
+      "title": "Dire Echo (itchio) Giveaway",
+      "description": "Explore deep space with this giveaway. Get Dire Echo for free on itch.io, a 3d sci-fi first-person exploration game featuring impressive visuals.",
+      "category": "game",
+      "platforms": [
+        "PC",
+        "Itch.io",
+        "DRM-Free"
+      ],
+      "currentPrice": "0",
+      "url": "https://www.gamerpower.com/dire-echo-itchio-giveaway",
+      "imageUrl": "https://www.gamerpower.com/offers/1b/6a27eafa35794.jpg",
+      "startsAt": "2026-12-23T14:53:19.000Z",
+      "endsAt": "2026-12-31T00:00:00.000Z",
+      "source": "GamerPower",
+      "sourceUrl": "https://www.gamerpower.com/dire-echo-itchio-giveaway",
+      "fetchedAt": "2026-12-25T15:00:25.841Z"
+    },
+    "queuedAt": "2026-12-25T15:00:25.841Z",
+    "status": "queued"
+  },
+  {
+    "key": "49def15e9f4b9890c002dd7c0c72076c0f4bb4e2bb80c5275b848dc485d996b4",
+    "channelId": "free-games",
+    "offer": {
+      "id": "gamerpower:3628",
+      "title": "Liminal Lane (itch.io) Giveaway",
+      "description": "Ready for a short walk? Grab Liminal Lane for free on itch.io until January 1st. Liminal Lane is a very short 3d first person walking simulator.",
+      "category": "game",
+      "platforms": [
+        "PC",
+        "Itch.io",
+        "DRM-Free"
+      ],
+      "currentPrice": "0",
+      "url": "https://www.gamerpower.com/liminal-lane-itch-io-giveaway",
+      "imageUrl": "https://www.gamerpower.com/offers/1b/69fe517a04b6a.jpg",
+      "startsAt": "2026-12-23T14:20:40.000Z",
+      "endsAt": "2027-01-01T00:00:00.000Z",
+      "source": "GamerPower",
+      "sourceUrl": "https://www.gamerpower.com/liminal-lane-itch-io-giveaway",
+      "fetchedAt": "2026-12-25T15:00:25.841Z"
+    },
+    "queuedAt": "2026-12-25T15:00:25.841Z",
+    "status": "queued"
+  },
+  {
+    "key": "f28bc17432b0133a07bdfb127fbc91f50fbccb4cda0174856aa39c7da9f84ed3",
+    "channelId": "free-games",
+    "offer": {
+      "id": "gamerpower:1669",
+      "title": "Assassin at Crimson Keep (itch.io) Giveaway",
+      "description": "Download Assassin at Crimson Keep for free via itch.io! Assassin at Crimson Keep is a short visual novel set in a dark world! Check it out!",
+      "category": "game",
+      "platforms": [
+        "PC",
+        "Itch.io",
+        "DRM-Free"
+      ],
+      "currentPrice": "0",
+      "url": "https://www.gamerpower.com/assassin-at-crimson-keep",
+      "imageUrl": "https://www.gamerpower.com/offers/1b/62e41a3c35b09.jpg",
+      "startsAt": "2026-12-23T09:20:43.000Z",
+      "endsAt": "2027-01-05T00:00:00.000Z",
+      "source": "GamerPower",
+      "sourceUrl": "https://www.gamerpower.com/assassin-at-crimson-keep",
+      "fetchedAt": "2026-12-25T15:00:25.841Z"
+    },
+    "queuedAt": "2026-12-25T15:00:25.841Z",
+    "status": "queued"
+  },
+  {
+    "key": "d04fa90d45d8b087aff9bddfbc6b55286bd26de4870e2353042e1bc18d201123",
+    "channelId": "free-games",
+    "offer": {
+      "id": "gamerpower:3771",
+      "title": "Liminal Space Holiday (Itch.io) Giveaway",
+      "description": "Enjoy a Liminal Space Holiday! Score Liminal Space Holiday for free via Itch.io! Liminal Space Holiday is a retro nostalgic adventure game with 3d graphics.",
+      "category": "game",
+      "platforms": [
+        "PC",
+        "Itch.io",
+        "DRM-Free"
+      ],
+      "currentPrice": "0",
+      "url": "https://www.gamerpower.com/liminal-space-holiday-itch-io-giveaway",
+      "imageUrl": "https://www.gamerpower.com/offers/1b/6aa2ad0a69420.jpg",
+      "startsAt": "2026-12-23T09:13:46.000Z",
+      "endsAt": "2027-01-01T00:00:00.000Z",
+      "source": "GamerPower",
+      "sourceUrl": "https://www.gamerpower.com/liminal-space-holiday-itch-io-giveaway",
+      "fetchedAt": "2026-12-25T15:00:25.841Z"
+    },
+    "queuedAt": "2026-12-25T15:00:25.841Z",
+    "status": "queued"
+  },
+  {
+    "key": "490caff2e9458f771d3f5cae704011c646c622d10f143b2c29b2a274b944c3c6",
+    "channelId": "free-games",
+    "offer": {
+      "id": "gamerpower:3595",
+      "title": "The Lost Painter (itchio) Giveaway",
+      "description": "Are you into liminal spaces? You can grab The Lost Painter for free on itch.io, it’s a single-player, first-person atmospheric walking sim.",
+      "category": "game",
+      "platforms": [
+        "PC",
+        "Itch.io",
+        "DRM-Free"
+      ],
+      "currentPrice": "0",
+      "url": "https://www.gamerpower.com/the-lost-painter-itchio-giveaway",
+      "imageUrl": "https://www.gamerpower.com/offers/1b/69e7686e9561b.jpg",
+      "startsAt": "2026-12-23T08:07:10.000Z",
+      "endsAt": "2027-01-01T00:00:00.000Z",
+      "source": "GamerPower",
+      "sourceUrl": "https://www.gamerpower.com/the-lost-painter-itchio-giveaway",
+      "fetchedAt": "2026-12-25T15:00:25.841Z"
+    },
+    "queuedAt": "2026-12-25T15:00:25.841Z",
+    "status": "queued"
+  },
+  {
+    "key": "afd67efbc55798cfa5c9d438f492ce1d7f2ef87c27a0fae2509d72a1a4bb568a",
+    "channelId": "free-games",
+    "offer": {
+      "id": "gamerpower:3553",
+      "title": "Sleep Demon (Itchio) Giveaway",
+      "description": "Download Sleep Demon for free on Itch.io, a indie single player walking simulator game about sleep paralysis.",
+      "category": "game",
+      "platforms": [
+        "PC",
+        "Itch.io",
+        "DRM-Free"
+      ],
+      "currentPrice": "0",
+      "url": "https://www.gamerpower.com/sleep-demon-itchio-giveaway",
+      "imageUrl": "https://www.gamerpower.com/offers/1b/69ca788f5d0d4.jpg",
+      "startsAt": "2026-07-01T20:24:19.000Z",
+      "endsAt": "2027-01-01T00:00:00.000Z",
+      "source": "GamerPower",
+      "sourceUrl": "https://www.gamerpower.com/sleep-demon-itchio-giveaway",
+      "fetchedAt": "2026-12-25T15:00:25.841Z"
+    },
+    "queuedAt": "2026-12-25T15:00:25.841Z",
+    "status": "queued"
   }
 ]
