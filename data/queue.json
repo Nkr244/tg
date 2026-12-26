@@ -222,30 +222,6 @@
     "status": "queued"
   },
   {
-    "key": "b984b3491f341757559aaea8faa009517ce64bca19aa95ea22e1694e70a3844c",
-    "channelId": "free-games",
-    "offer": {
-      "id": "gamerpower:3910",
-      "title": "Memoria (GOG) Giveaway",
-      "description": "Memoria is free on GOG right now, DRM-free to keep. Memoria is a point-and-click fantasy adventure set in The Dark Eye universe, following two heroes separated by 500 years.",
-      "category": "game",
-      "platforms": [
-        "PC",
-        "GOG"
-      ],
-      "currentPrice": "0",
-      "url": "https://www.gamerpower.com/memoria-gog-giveaway",
-      "imageUrl": "https://www.gamerpower.com/offers/1b/6b2e7f484d570.jpg",
-      "startsAt": "2026-12-25T09:38:18.000Z",
-      "endsAt": "2026-12-28T00:00:00.000Z",
-      "source": "GamerPower",
-      "sourceUrl": "https://www.gamerpower.com/memoria-gog-giveaway",
-      "fetchedAt": "2026-12-25T18:00:22.281Z"
-    },
-    "queuedAt": "2026-12-25T18:00:22.281Z",
-    "status": "sending"
-  },
-  {
     "key": "f53b499f30abf73796673d65120c706bd2a8f3f74aebbca4201be527979a40ba",
     "channelId": "free-games",
     "offer": {
