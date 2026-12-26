@@ -222,30 +222,6 @@
     "status": "queued"
   },
   {
-    "key": "94debf17d9d338157a71ff7880562b31b10d7ca7016fda00a2c98139e8602a16",
-    "channelId": "free-games",
-    "offer": {
-      "id": "gamerpower:3183",
-      "title": "DEATHLOOP (Epic Games) Giveaway",
-      "description": "Are you ready to brake the loop? Score DEATHLOOP for free on Epic Games Store! DEATHLOOP is a popular first person shooter from Arkane Lyon, the studio behind Dishonored.",
-      "category": "game",
-      "platforms": [
-        "PC",
-        "Epic Games Store"
-      ],
-      "currentPrice": "0",
-      "url": "https://www.gamerpower.com/deathloop-epic-games-giveaway",
-      "imageUrl": "https://www.gamerpower.com/offers/1b/6841b32328955.jpg",
-      "startsAt": "2026-12-25T11:01:00.000Z",
-      "endsAt": "2026-12-26T00:00:00.000Z",
-      "source": "GamerPower",
-      "sourceUrl": "https://www.gamerpower.com/deathloop-epic-games-giveaway",
-      "fetchedAt": "2026-12-25T18:00:22.281Z"
-    },
-    "queuedAt": "2026-12-25T18:00:22.281Z",
-    "status": "queued"
-  },
-  {
     "key": "b984b3491f341757559aaea8faa009517ce64bca19aa95ea22e1694e70a3844c",
     "channelId": "free-games",
     "offer": {
@@ -413,6 +389,30 @@
       "fetchedAt": "2026-12-25T18:00:22.281Z"
     },
     "queuedAt": "2026-12-25T18:00:22.281Z",
+    "status": "queued"
+  },
+  {
+    "key": "c62c6bfb6c9745aae5dc3fe63b6d6fdd0894efcfa60cdb2ab2ca692ddd6a86de",
+    "channelId": "free-games",
+    "offer": {
+      "id": "gamerpower:3915",
+      "title": "The Seven Enchantments (Epic Games) Giveaway",
+      "description": "Explore a cursed village today! The Seven Enchantments is free on the Epic Games Store through a special developer giveaway. The Seven Enchantments is a first-person folk horror adventure from Revolt Entertainment.",
+      "category": "game",
+      "platforms": [
+        "PC",
+        "Epic Games Store"
+      ],
+      "currentPrice": "0",
+      "url": "https://www.gamerpower.com/the-seven-enchantments-epic-games-giveaway",
+      "imageUrl": "https://www.gamerpower.com/offers/1b/6b2ee6f83ade8.jpg",
+      "startsAt": "2026-12-25T17:02:30.000Z",
+      "endsAt": "2026-12-29T00:00:00.000Z",
+      "source": "GamerPower",
+      "sourceUrl": "https://www.gamerpower.com/the-seven-enchantments-epic-games-giveaway",
+      "fetchedAt": "2026-12-26T00:00:45.073Z"
+    },
+    "queuedAt": "2026-12-26T00:00:45.073Z",
     "status": "queued"
   }
 ]
