@@ -390,29 +390,5 @@
     },
     "queuedAt": "2026-12-26T03:00:40.480Z",
     "status": "queued"
-  },
-  {
-    "key": "77d2c07871f81d0a5df65342785e093b70207562a7880a5f40e0abff16014986",
-    "channelId": "free-games",
-    "offer": {
-      "id": "gamerpower:3917",
-      "title": "UNBEATABLE (Epic Games) Giveaway",
-      "description": "Music is illegal in UNBEATABLE and it's free on the Epic Games Store for 24 hours. You play as Beat on the run with her band hitting notes in rhythm battles and exploring a hand-drawn anime-style world between gigs. Claim it before December 27 and it's yours to keep.",
-      "category": "game",
-      "platforms": [
-        "PC",
-        "Epic Games Store"
-      ],
-      "currentPrice": "0",
-      "url": "https://www.gamerpower.com/unbeatable-epic-games-giveaway",
-      "imageUrl": "https://www.gamerpower.com/offers/1b/6b2fe5aef27a2.jpg",
-      "startsAt": "2026-12-26T11:06:33.000Z",
-      "endsAt": "2026-12-27T00:00:00.000Z",
-      "source": "GamerPower",
-      "sourceUrl": "https://www.gamerpower.com/unbeatable-epic-games-giveaway",
-      "fetchedAt": "2026-12-26T18:00:24.530Z"
-    },
-    "queuedAt": "2026-12-26T18:00:24.530Z",
-    "status": "sending"
   }
 ]

@@ -1381,5 +1381,29 @@
     "messageId": 59,
     "sentAt": "2026-12-26T12:00:30.206Z",
     "shortsText": "Shorts: The Seven Enchantments\nИсточник: https://www.gamerpower.com/the-seven-enchantments-epic-games-giveaway\nПрямая ссылка: https://www.gamerpower.com/the-seven-enchantments-epic-games-giveaway\nСрок по источнику: 2026-12-29; точное время проверьте на странице акции.\nПост: https://t.me/halyava_exe_hub/59\n\nПромпт для Gemini: Создай вертикальный ролик 9:16 длительностью около 10 секунд в стиле ретро-терминала Халява.exe. Используй только собственную пиксельную графику, фон #0B0E13, акценты #39FF88 и #FFCC00, текст #F5F5F5. Без чужого геймплея, логотипов игр, платной музыки и резких вспышек. Чёткий крупный текст для телефона. Не добавляй фактов, которых нет ниже.\n0–3 с: крупно «The Seven Enchantments».\n3–7 с: «можно забрать бесплатно».\n7–10 с: «Ссылка в канале · Запусти халяву».\nРусская озвучка: «The Seven Enchantments: можно забрать бесплатно. Ссылка — в Халява.exe.»\nЭкранный текст: «The Seven Enchantments» / «можно забрать бесплатно» / «Халява.exe».\nЗаголовок: The Seven Enchantments — можно забрать бесплатно | Халява.exe\nОписание: можно забрать бесплатно. Условия и ссылка: https://t.me/halyava_exe_hub/59. Срок по источнику: 2026-12-29; точное время проверьте на странице акции.\n#ХаляваExe #Бесплатно #Игры #Программы"
+  },
+  {
+    "key": "77d2c07871f81d0a5df65342785e093b70207562a7880a5f40e0abff16014986",
+    "channelId": "free-games",
+    "offer": {
+      "id": "gamerpower:3917",
+      "title": "UNBEATABLE (Epic Games) Giveaway",
+      "description": "Music is illegal in UNBEATABLE and it's free on the Epic Games Store for 24 hours. You play as Beat on the run with her band hitting notes in rhythm battles and exploring a hand-drawn anime-style world between gigs. Claim it before December 27 and it's yours to keep.",
+      "category": "game",
+      "platforms": [
+        "PC",
+        "Epic Games Store"
+      ],
+      "currentPrice": "0",
+      "url": "https://www.gamerpower.com/unbeatable-epic-games-giveaway",
+      "imageUrl": "https://www.gamerpower.com/offers/1b/6b2fe5aef27a2.jpg",
+      "startsAt": "2026-12-26T11:06:33.000Z",
+      "endsAt": "2026-12-27T00:00:00.000Z",
+      "source": "GamerPower",
+      "sourceUrl": "https://www.gamerpower.com/unbeatable-epic-games-giveaway",
+      "fetchedAt": "2026-12-26T18:00:24.530Z"
+    },
+    "messageId": 60,
+    "sentAt": "2026-12-26T18:00:28.188Z"
   }
 ]
