@@ -72,31 +72,6 @@
     "status": "queued"
   },
   {
-    "key": "49def15e9f4b9890c002dd7c0c72076c0f4bb4e2bb80c5275b848dc485d996b4",
-    "channelId": "free-games",
-    "offer": {
-      "id": "gamerpower:3628",
-      "title": "Liminal Lane (itch.io) Giveaway",
-      "description": "Ready for a short walk? Grab Liminal Lane for free on itch.io until January 1st. Liminal Lane is a very short 3d first person walking simulator.",
-      "category": "game",
-      "platforms": [
-        "PC",
-        "Itch.io",
-        "DRM-Free"
-      ],
-      "currentPrice": "0",
-      "url": "https://www.gamerpower.com/liminal-lane-itch-io-giveaway",
-      "imageUrl": "https://www.gamerpower.com/offers/1b/69fe517a04b6a.jpg",
-      "startsAt": "2026-12-23T14:20:40.000Z",
-      "endsAt": "2027-01-01T00:00:00.000Z",
-      "source": "GamerPower",
-      "sourceUrl": "https://www.gamerpower.com/liminal-lane-itch-io-giveaway",
-      "fetchedAt": "2026-12-25T15:00:25.841Z"
-    },
-    "queuedAt": "2026-12-25T15:00:25.841Z",
-    "status": "sending"
-  },
-  {
     "key": "f28bc17432b0133a07bdfb127fbc91f50fbccb4cda0174856aa39c7da9f84ed3",
     "channelId": "free-games",
     "offer": {
