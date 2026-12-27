@@ -340,5 +340,29 @@
     },
     "queuedAt": "2026-12-26T03:00:40.480Z",
     "status": "queued"
+  },
+  {
+    "key": "a3d6216e1c5f9d7d91845228ab563e1e5e5dce01ada5054ab53b2961d434119a",
+    "channelId": "free-games",
+    "offer": {
+      "id": "gamerpower:3918",
+      "title": "Monument Valley 3 (Epic Games) Giveaway",
+      "description": "Monument Valley 3 is the next chapter of the beautiful puzzle series, and it's free on the Epic Games Store for 24 hours. Guide Noor through impossible architecture and optical-illusion puzzles. Claim it before December 28 and it's yours to keep.",
+      "category": "game",
+      "platforms": [
+        "PC",
+        "Epic Games Store"
+      ],
+      "currentPrice": "0",
+      "url": "https://www.gamerpower.com/monument-valley-3-epic-games-giveaway",
+      "imageUrl": "https://www.gamerpower.com/offers/1b/6b313689dea99.jpg",
+      "startsAt": "2026-12-27T11:03:35.000Z",
+      "endsAt": "2026-12-28T00:00:00.000Z",
+      "source": "GamerPower",
+      "sourceUrl": "https://www.gamerpower.com/monument-valley-3-epic-games-giveaway",
+      "fetchedAt": "2026-12-27T18:00:25.153Z"
+    },
+    "queuedAt": "2026-12-27T18:00:25.153Z",
+    "status": "queued"
   }
 ]
