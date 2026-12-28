@@ -97,31 +97,6 @@
     "status": "queued"
   },
   {
-    "key": "490caff2e9458f771d3f5cae704011c646c622d10f143b2c29b2a274b944c3c6",
-    "channelId": "free-games",
-    "offer": {
-      "id": "gamerpower:3595",
-      "title": "The Lost Painter (itchio) Giveaway",
-      "description": "Are you into liminal spaces? You can grab The Lost Painter for free on itch.io, it’s a single-player, first-person atmospheric walking sim.",
-      "category": "game",
-      "platforms": [
-        "PC",
-        "Itch.io",
-        "DRM-Free"
-      ],
-      "currentPrice": "0",
-      "url": "https://www.gamerpower.com/the-lost-painter-itchio-giveaway",
-      "imageUrl": "https://www.gamerpower.com/offers/1b/69e7686e9561b.jpg",
-      "startsAt": "2026-12-23T08:07:10.000Z",
-      "endsAt": "2027-01-01T00:00:00.000Z",
-      "source": "GamerPower",
-      "sourceUrl": "https://www.gamerpower.com/the-lost-painter-itchio-giveaway",
-      "fetchedAt": "2026-12-25T15:00:25.841Z"
-    },
-    "queuedAt": "2026-12-25T15:00:25.841Z",
-    "status": "sending"
-  },
-  {
     "key": "afd67efbc55798cfa5c9d438f492ce1d7f2ef87c27a0fae2509d72a1a4bb568a",
     "channelId": "free-games",
     "offer": {
