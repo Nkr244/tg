@@ -1509,5 +1509,29 @@
     "messageId": 64,
     "sentAt": "2026-12-28T12:00:29.248Z",
     "shortsText": "Shorts: The Lost Painter (itchio)\nИсточник: https://www.gamerpower.com/the-lost-painter-itchio-giveaway\nПрямая ссылка: https://www.gamerpower.com/the-lost-painter-itchio-giveaway\nСрок по источнику: 2027-01-01; точное время проверьте на странице акции.\nПост: https://t.me/halyava_exe_hub/64\n\nПромпт для Gemini: Создай вертикальный ролик 9:16 длительностью около 10 секунд в стиле ретро-терминала Халява.exe. Используй только собственную пиксельную графику, фон #0B0E13, акценты #39FF88 и #FFCC00, текст #F5F5F5. Без чужого геймплея, логотипов игр, платной музыки и резких вспышек. Чёткий крупный текст для телефона. Не добавляй фактов, которых нет ниже.\n0–3 с: крупно «The Lost Painter (itchio)».\n3–7 с: «можно забрать бесплатно».\n7–10 с: «Ссылка в канале · Запусти халяву».\nРусская озвучка: «The Lost Painter (itchio): можно забрать бесплатно. Ссылка — в Халява.exe.»\nЭкранный текст: «The Lost Painter (itchio)» / «можно забрать бесплатно» / «Халява.exe».\nЗаголовок: The Lost Painter (itchio) — можно забрать бесплатно | Халява.exe\nОписание: можно забрать бесплатно. Условия и ссылка: https://t.me/halyava_exe_hub/64. Срок по источнику: 2027-01-01; точное время проверьте на странице акции.\n#ХаляваExe #Бесплатно #Игры #Программы"
+  },
+  {
+    "key": "5ff58a702d371f2317c837eb9ab6d98ee9aef7ba59917f8c29063eb0bccbcb7f",
+    "channelId": "free-games",
+    "offer": {
+      "id": "gamerpower:609",
+      "title": "Alien: Isolation (Epic Games) Giveaway",
+      "description": "Epic Games Store is back with another giveaway! Claim Alien: Isolation for free and keep it forever on your Epic Games Store library! Alien: Isolation is a single-player survival horror game developed by Creative Assembly.",
+      "category": "game",
+      "platforms": [
+        "PC",
+        "Epic Games Store"
+      ],
+      "currentPrice": "0",
+      "url": "https://www.gamerpower.com/free-alien-isolation-epic-store",
+      "imageUrl": "https://www.gamerpower.com/offers/1b/6b32885ca554c.jpg",
+      "startsAt": "2026-12-28T11:03:09.000Z",
+      "endsAt": "2026-12-29T00:00:00.000Z",
+      "source": "GamerPower",
+      "sourceUrl": "https://www.gamerpower.com/free-alien-isolation-epic-store",
+      "fetchedAt": "2026-12-28T18:00:25.917Z"
+    },
+    "messageId": 65,
+    "sentAt": "2026-12-28T18:00:31.089Z"
   }
 ]
