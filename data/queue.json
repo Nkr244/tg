@@ -97,31 +97,6 @@
     "status": "queued"
   },
   {
-    "key": "d04fa90d45d8b087aff9bddfbc6b55286bd26de4870e2353042e1bc18d201123",
-    "channelId": "free-games",
-    "offer": {
-      "id": "gamerpower:3771",
-      "title": "Liminal Space Holiday (Itch.io) Giveaway",
-      "description": "Enjoy a Liminal Space Holiday! Score Liminal Space Holiday for free via Itch.io! Liminal Space Holiday is a retro nostalgic adventure game with 3d graphics.",
-      "category": "game",
-      "platforms": [
-        "PC",
-        "Itch.io",
-        "DRM-Free"
-      ],
-      "currentPrice": "0",
-      "url": "https://www.gamerpower.com/liminal-space-holiday-itch-io-giveaway",
-      "imageUrl": "https://www.gamerpower.com/offers/1b/6aa2ad0a69420.jpg",
-      "startsAt": "2026-12-23T09:13:46.000Z",
-      "endsAt": "2027-01-01T00:00:00.000Z",
-      "source": "GamerPower",
-      "sourceUrl": "https://www.gamerpower.com/liminal-space-holiday-itch-io-giveaway",
-      "fetchedAt": "2026-12-25T15:00:25.841Z"
-    },
-    "queuedAt": "2026-12-25T15:00:25.841Z",
-    "status": "sending"
-  },
-  {
     "key": "490caff2e9458f771d3f5cae704011c646c622d10f143b2c29b2a274b944c3c6",
     "channelId": "free-games",
     "offer": {
