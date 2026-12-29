@@ -1584,5 +1584,29 @@
     "messageId": 67,
     "sentAt": "2026-12-29T09:00:33.643Z",
     "shortsText": "Shorts: Hotdog Killer (Itch.io)\nИсточник: https://www.gamerpower.com/hotdog-killer-itch-io-giveaway\nПрямая ссылка: https://www.gamerpower.com/hotdog-killer-itch-io-giveaway\nСрок по источнику: 2027-01-01; точное время проверьте на странице акции.\nПост: https://t.me/halyava_exe_hub/67\n\nПромпт для Gemini: Создай вертикальный ролик 9:16 длительностью около 10 секунд в стиле ретро-терминала Халява.exe. Используй только собственную пиксельную графику, фон #0B0E13, акценты #39FF88 и #FFCC00, текст #F5F5F5. Без чужого геймплея, логотипов игр, платной музыки и резких вспышек. Чёткий крупный текст для телефона. Не добавляй фактов, которых нет ниже.\n0–3 с: крупно «Hotdog Killer (Itch.io)».\n3–7 с: «можно забрать бесплатно».\n7–10 с: «Ссылка в канале · Запусти халяву».\nРусская озвучка: «Hotdog Killer (Itch.io): можно забрать бесплатно. Ссылка — в Халява.exe.»\nЭкранный текст: «Hotdog Killer (Itch.io)» / «можно забрать бесплатно» / «Халява.exe».\nЗаголовок: Hotdog Killer (Itch.io) — можно забрать бесплатно | Халява.exe\nОписание: можно забрать бесплатно. Условия и ссылка: https://t.me/halyava_exe_hub/67. Срок по источнику: 2027-01-01; точное время проверьте на странице акции.\n#ХаляваExe #Бесплатно #Игры #Программы"
+  },
+  {
+    "key": "030896538319f11505c7ae4822bcbbf76f7df5768c209a7de8129e3ecf58e09d",
+    "channelId": "free-games",
+    "offer": {
+      "id": "gamerpower:3555",
+      "title": "Together After Dark (Epic Games) Giveaway",
+      "description": "Who does not like to dive deep into a dark and dangerous forest? Together After Dark is free on Epic Games Store until January 2! Together After Dark is a co-op survival game for 1-4 players. Try it out!",
+      "category": "game",
+      "platforms": [
+        "PC",
+        "Epic Games Store"
+      ],
+      "currentPrice": "0",
+      "url": "https://www.gamerpower.com/together-after-dark-epic-games-giveaway",
+      "imageUrl": "https://www.gamerpower.com/offers/1b/69cafab460c8e.jpg",
+      "startsAt": "2026-12-25T21:16:39.000Z",
+      "endsAt": "2027-01-02T00:00:00.000Z",
+      "source": "GamerPower",
+      "sourceUrl": "https://www.gamerpower.com/together-after-dark-epic-games-giveaway",
+      "fetchedAt": "2026-12-26T03:00:40.480Z"
+    },
+    "messageId": 68,
+    "sentAt": "2026-12-29T15:00:30.099Z"
   }
 ]
