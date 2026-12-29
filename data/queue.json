@@ -241,5 +241,29 @@
     },
     "queuedAt": "2026-12-28T00:00:25.601Z",
     "status": "queued"
+  },
+  {
+    "key": "65bf982e1e4e842c00f37c36b938e25c90aadc29de0c1ecccb1bf1477d21ed13",
+    "channelId": "free-games",
+    "offer": {
+      "id": "gamerpower:3920",
+      "title": "The Survivalists (Epic Games) Giveaway",
+      "description": "The Survivalists is a co-op survival adventure from the makers of The Escapists, and it's free on the Epic Games Store for 24 hours. Explore a procedurally generated island, build a base, craft tools and train monkeys to help you survive. Claim it before December 30 and it's yours to keep.",
+      "category": "game",
+      "platforms": [
+        "PC",
+        "Epic Games Store"
+      ],
+      "currentPrice": "0",
+      "url": "https://www.gamerpower.com/the-survivalists-epic-games-giveaway",
+      "imageUrl": "https://www.gamerpower.com/offers/1b/6b33da71e62f7.jpg",
+      "startsAt": "2026-12-29T11:06:57.000Z",
+      "endsAt": "2026-12-30T00:00:00.000Z",
+      "source": "GamerPower",
+      "sourceUrl": "https://www.gamerpower.com/the-survivalists-epic-games-giveaway",
+      "fetchedAt": "2026-12-29T18:00:25.746Z"
+    },
+    "queuedAt": "2026-12-29T18:00:25.746Z",
+    "status": "queued"
   }
 ]
