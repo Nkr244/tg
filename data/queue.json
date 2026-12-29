@@ -240,7 +240,7 @@
       "fetchedAt": "2026-12-26T03:00:40.480Z"
     },
     "queuedAt": "2026-12-26T03:00:40.480Z",
-    "status": "queued"
+    "status": "sending"
   },
   {
     "key": "2c846d5d1ec07aa64a49e8f74531562cc9fc48dc7124c6d2b39c323bb4fda92c",
