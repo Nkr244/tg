@@ -72,31 +72,6 @@
     "status": "queued"
   },
   {
-    "key": "f28bc17432b0133a07bdfb127fbc91f50fbccb4cda0174856aa39c7da9f84ed3",
-    "channelId": "free-games",
-    "offer": {
-      "id": "gamerpower:1669",
-      "title": "Assassin at Crimson Keep (itch.io) Giveaway",
-      "description": "Download Assassin at Crimson Keep for free via itch.io! Assassin at Crimson Keep is a short visual novel set in a dark world! Check it out!",
-      "category": "game",
-      "platforms": [
-        "PC",
-        "Itch.io",
-        "DRM-Free"
-      ],
-      "currentPrice": "0",
-      "url": "https://www.gamerpower.com/assassin-at-crimson-keep",
-      "imageUrl": "https://www.gamerpower.com/offers/1b/62e41a3c35b09.jpg",
-      "startsAt": "2026-12-23T09:20:43.000Z",
-      "endsAt": "2027-01-05T00:00:00.000Z",
-      "source": "GamerPower",
-      "sourceUrl": "https://www.gamerpower.com/assassin-at-crimson-keep",
-      "fetchedAt": "2026-12-25T15:00:25.841Z"
-    },
-    "queuedAt": "2026-12-25T15:00:25.841Z",
-    "status": "sending"
-  },
-  {
     "key": "ab9fc3384012a8b51bafeff21753d6261b7e3eaef0be713120cfcdaa24ac1be4",
     "channelId": "free-games",
     "offer": {

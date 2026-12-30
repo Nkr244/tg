@@ -1608,5 +1608,31 @@
     },
     "messageId": 68,
     "sentAt": "2026-12-29T15:00:30.099Z"
+  },
+  {
+    "key": "f28bc17432b0133a07bdfb127fbc91f50fbccb4cda0174856aa39c7da9f84ed3",
+    "channelId": "free-games",
+    "offer": {
+      "id": "gamerpower:1669",
+      "title": "Assassin at Crimson Keep (itch.io) Giveaway",
+      "description": "Download Assassin at Crimson Keep for free via itch.io! Assassin at Crimson Keep is a short visual novel set in a dark world! Check it out!",
+      "category": "game",
+      "platforms": [
+        "PC",
+        "Itch.io",
+        "DRM-Free"
+      ],
+      "currentPrice": "0",
+      "url": "https://www.gamerpower.com/assassin-at-crimson-keep",
+      "imageUrl": "https://www.gamerpower.com/offers/1b/62e41a3c35b09.jpg",
+      "startsAt": "2026-12-23T09:20:43.000Z",
+      "endsAt": "2027-01-05T00:00:00.000Z",
+      "source": "GamerPower",
+      "sourceUrl": "https://www.gamerpower.com/assassin-at-crimson-keep",
+      "fetchedAt": "2026-12-25T15:00:25.841Z"
+    },
+    "messageId": 69,
+    "sentAt": "2026-12-30T06:00:29.878Z",
+    "shortsText": "Shorts: Assassin at Crimson Keep (itch.io)\nИсточник: https://www.gamerpower.com/assassin-at-crimson-keep\nПрямая ссылка: https://www.gamerpower.com/assassin-at-crimson-keep\nСрок по источнику: 2027-01-05; точное время проверьте на странице акции.\nПост: https://t.me/halyava_exe_hub/69\n\nПромпт для Gemini: Создай вертикальный ролик 9:16 длительностью около 10 секунд в стиле ретро-терминала Халява.exe. Используй только собственную пиксельную графику, фон #0B0E13, акценты #39FF88 и #FFCC00, текст #F5F5F5. Без чужого геймплея, логотипов игр, платной музыки и резких вспышек. Чёткий крупный текст для телефона. Не добавляй фактов, которых нет ниже.\n0–3 с: крупно «Assassin at Crimson Keep (itch.io)».\n3–7 с: «можно забрать бесплатно».\n7–10 с: «Ссылка в канале · Запусти халяву».\nРусская озвучка: «Assassin at Crimson Keep (itch.io): можно забрать бесплатно. Ссылка — в Халява.exe.»\nЭкранный текст: «Assassin at Crimson Keep (itch.io)» / «можно забрать бесплатно» / «Халява.exe».\nЗаголовок: Assassin at Crimson Keep (itch.io) — можно забрать бесплатно | Халява.exe\nОписание: можно забрать бесплатно. Условия и ссылка: https://t.me/halyava_exe_hub/69. Срок по источнику: 2027-01-05; точное время проверьте на странице акции.\n#ХаляваExe #Бесплатно #Игры #Программы"
   }
 ]
