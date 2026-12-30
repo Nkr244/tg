@@ -216,29 +216,5 @@
     },
     "queuedAt": "2026-12-28T00:00:25.601Z",
     "status": "queued"
-  },
-  {
-    "key": "649adc969fba0dfd8759c2d08e0880fde1e29110726fa1b6cc3b761b0aa1bf36",
-    "channelId": "free-games",
-    "offer": {
-      "id": "gamerpower:3922",
-      "title": "Another Crab's Treasure (Epic Games) Giveaway",
-      "description": "Another Crab's Treasure turns a hermit crab's money trouble into a colourful soulslike adventure under the sea. It's free on the Epic Games Store for 24 hours, so grab it before December 31! As Kril, you'll dodge, parry and whack through a polluted ocean to buy back your home.",
-      "category": "game",
-      "platforms": [
-        "PC",
-        "Epic Games Store"
-      ],
-      "currentPrice": "0",
-      "url": "https://www.gamerpower.com/another-crabs-treasure-epic-games-giveaway",
-      "imageUrl": "https://www.gamerpower.com/offers/1b/6b352b122c532.jpg",
-      "startsAt": "2026-12-30T11:04:30.000Z",
-      "endsAt": "2026-12-31T00:00:00.000Z",
-      "source": "GamerPower",
-      "sourceUrl": "https://www.gamerpower.com/another-crabs-treasure-epic-games-giveaway",
-      "fetchedAt": "2026-12-30T18:00:32.757Z"
-    },
-    "queuedAt": "2026-12-30T18:00:32.757Z",
-    "status": "sending"
   }
 ]

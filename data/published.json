@@ -1659,5 +1659,29 @@
     "messageId": 70,
     "sentAt": "2026-12-30T15:00:31.521Z",
     "shortsText": "Shorts: Anna's Quest\nИсточник: https://www.gamerpower.com/annas-quest-gog-giveaway\nПрямая ссылка: https://www.gamerpower.com/annas-quest-gog-giveaway\nСрок по источнику: 2027-01-02; точное время проверьте на странице акции.\nПост: https://t.me/halyava_exe_hub/70\n\nПромпт для Gemini: Создай вертикальный ролик 9:16 длительностью около 10 секунд в стиле ретро-терминала Халява.exe. Используй только собственную пиксельную графику, фон #0B0E13, акценты #39FF88 и #FFCC00, текст #F5F5F5. Без чужого геймплея, логотипов игр, платной музыки и резких вспышек. Чёткий крупный текст для телефона. Не добавляй фактов, которых нет ниже.\n0–3 с: крупно «Anna's Quest».\n3–7 с: «можно забрать бесплатно».\n7–10 с: «Ссылка в канале · Запусти халяву».\nРусская озвучка: «Anna's Quest: можно забрать бесплатно. Ссылка — в Халява.exe.»\nЭкранный текст: «Anna's Quest» / «можно забрать бесплатно» / «Халява.exe».\nЗаголовок: Anna's Quest — можно забрать бесплатно | Халява.exe\nОписание: можно забрать бесплатно. Условия и ссылка: https://t.me/halyava_exe_hub/70. Срок по источнику: 2027-01-02; точное время проверьте на странице акции.\n#ХаляваExe #Бесплатно #Игры #Программы"
+  },
+  {
+    "key": "649adc969fba0dfd8759c2d08e0880fde1e29110726fa1b6cc3b761b0aa1bf36",
+    "channelId": "free-games",
+    "offer": {
+      "id": "gamerpower:3922",
+      "title": "Another Crab's Treasure (Epic Games) Giveaway",
+      "description": "Another Crab's Treasure turns a hermit crab's money trouble into a colourful soulslike adventure under the sea. It's free on the Epic Games Store for 24 hours, so grab it before December 31! As Kril, you'll dodge, parry and whack through a polluted ocean to buy back your home.",
+      "category": "game",
+      "platforms": [
+        "PC",
+        "Epic Games Store"
+      ],
+      "currentPrice": "0",
+      "url": "https://www.gamerpower.com/another-crabs-treasure-epic-games-giveaway",
+      "imageUrl": "https://www.gamerpower.com/offers/1b/6b352b122c532.jpg",
+      "startsAt": "2026-12-30T11:04:30.000Z",
+      "endsAt": "2026-12-31T00:00:00.000Z",
+      "source": "GamerPower",
+      "sourceUrl": "https://www.gamerpower.com/another-crabs-treasure-epic-games-giveaway",
+      "fetchedAt": "2026-12-30T18:00:32.757Z"
+    },
+    "messageId": 71,
+    "sentAt": "2026-12-30T18:00:37.561Z"
   }
 ]
