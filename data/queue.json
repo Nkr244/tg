@@ -216,29 +216,5 @@
     },
     "queuedAt": "2026-12-28T00:00:25.601Z",
     "status": "queued"
-  },
-  {
-    "key": "a884c597d5674fc027d14ad3a81ef62ad25fad4b05644942f6bd52cc8d72fe16",
-    "channelId": "free-games",
-    "offer": {
-      "id": "gamerpower:3921",
-      "title": "Anna's Quest (GOG) Giveaway",
-      "description": "Anna's Quest is a hand-drawn point-and-click adventure, and it's free on GOG right now. Anna has a long journey home through a dark fairytale world full of puzzles. Claim it before January 2, 2027 and it's yours to keep, DRM-free.",
-      "category": "game",
-      "platforms": [
-        "PC",
-        "GOG"
-      ],
-      "currentPrice": "0",
-      "url": "https://www.gamerpower.com/annas-quest-gog-giveaway",
-      "imageUrl": "https://www.gamerpower.com/offers/1b/6b3510a9390fa.jpg",
-      "startsAt": "2026-12-30T09:12:17.000Z",
-      "endsAt": "2027-01-02T00:00:00.000Z",
-      "source": "GamerPower",
-      "sourceUrl": "https://www.gamerpower.com/annas-quest-gog-giveaway",
-      "fetchedAt": "2026-12-30T15:00:26.585Z"
-    },
-    "queuedAt": "2026-12-30T15:00:26.585Z",
-    "status": "sending"
   }
 ]
