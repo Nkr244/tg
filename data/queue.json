@@ -121,31 +121,6 @@
     "status": "uncertain"
   },
   {
-    "key": "80b8b904c60fb910b5896a3806b837f80123e3d0c033f9b7e695a475f4a2cd53",
-    "channelId": "free-games",
-    "offer": {
-      "id": "gamerpower:3386",
-      "title": "Maze Burrow (itch.io) Giveaway",
-      "description": "It’s time to fight back against the moles! Grab Maze Burrow for free on itch.io. Maze Burrow is a indie Sokoban-inspired puzzle game that involves pushing and pulling blocks.",
-      "category": "game",
-      "platforms": [
-        "PC",
-        "Itch.io",
-        "DRM-Free"
-      ],
-      "currentPrice": "0",
-      "url": "https://www.gamerpower.com/maze-burrow-itch-io-giveaway",
-      "imageUrl": "https://www.gamerpower.com/offers/1b/69299d3b3bc10.jpg",
-      "startsAt": "2026-12-23T08:01:47.000Z",
-      "endsAt": "2027-01-05T00:00:00.000Z",
-      "source": "GamerPower",
-      "sourceUrl": "https://www.gamerpower.com/maze-burrow-itch-io-giveaway",
-      "fetchedAt": "2026-12-25T18:00:22.281Z"
-    },
-    "queuedAt": "2026-12-25T18:00:22.281Z",
-    "status": "sending"
-  },
-  {
     "key": "2c846d5d1ec07aa64a49e8f74531562cc9fc48dc7124c6d2b39c323bb4fda92c",
     "channelId": "free-games",
     "offer": {

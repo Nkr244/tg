@@ -1733,5 +1733,30 @@
     "messageId": 73,
     "sentAt": "2026-12-31T12:00:40.312Z",
     "shortsText": "Shorts: Easy as Pi (Itch.io)\nИсточник: https://www.gamerpower.com/easy-as-pi-itch-io-giveaway\nПрямая ссылка: https://www.gamerpower.com/easy-as-pi-itch-io-giveaway\nСрок по источнику: 2027-01-05; точное время проверьте на странице акции.\nПост: https://t.me/halyava_exe_hub/73\n\nПромпт для Gemini: Создай вертикальный ролик 9:16 длительностью около 10 секунд в стиле ретро-терминала Халява.exe. Используй только собственную пиксельную графику, фон #0B0E13, акценты #39FF88 и #FFCC00, текст #F5F5F5. Без чужого геймплея, логотипов игр, платной музыки и резких вспышек. Чёткий крупный текст для телефона. Не добавляй фактов, которых нет ниже.\n0–3 с: крупно «Easy as Pi (Itch.io)».\n3–7 с: «можно забрать бесплатно».\n7–10 с: «Ссылка в канале · Запусти халяву».\nРусская озвучка: «Easy as Pi (Itch.io): можно забрать бесплатно. Ссылка — в Халява.exe.»\nЭкранный текст: «Easy as Pi (Itch.io)» / «можно забрать бесплатно» / «Халява.exe».\nЗаголовок: Easy as Pi (Itch.io) — можно забрать бесплатно | Халява.exe\nОписание: можно забрать бесплатно. Условия и ссылка: https://t.me/halyava_exe_hub/73. Срок по источнику: 2027-01-05; точное время проверьте на странице акции.\n#ХаляваExe #Бесплатно #Игры #Программы"
+  },
+  {
+    "key": "80b8b904c60fb910b5896a3806b837f80123e3d0c033f9b7e695a475f4a2cd53",
+    "channelId": "free-games",
+    "offer": {
+      "id": "gamerpower:3386",
+      "title": "Maze Burrow (itch.io) Giveaway",
+      "description": "It’s time to fight back against the moles! Grab Maze Burrow for free on itch.io. Maze Burrow is a indie Sokoban-inspired puzzle game that involves pushing and pulling blocks.",
+      "category": "game",
+      "platforms": [
+        "PC",
+        "Itch.io",
+        "DRM-Free"
+      ],
+      "currentPrice": "0",
+      "url": "https://www.gamerpower.com/maze-burrow-itch-io-giveaway",
+      "imageUrl": "https://www.gamerpower.com/offers/1b/69299d3b3bc10.jpg",
+      "startsAt": "2026-12-23T08:01:47.000Z",
+      "endsAt": "2027-01-05T00:00:00.000Z",
+      "source": "GamerPower",
+      "sourceUrl": "https://www.gamerpower.com/maze-burrow-itch-io-giveaway",
+      "fetchedAt": "2026-12-25T18:00:22.281Z"
+    },
+    "messageId": 74,
+    "sentAt": "2026-12-31T15:00:46.486Z"
   }
 ]
