@@ -96,30 +96,6 @@
     "status": "uncertain"
   },
   {
-    "key": "995bdd1738abce8c528e60426014b5bc6fdb2c9c1f056cb96dba29ae4cbb4ffa",
-    "channelId": "free-games",
-    "offer": {
-      "id": "gamerpower:3911",
-      "title": "Easy as Pi (Itch.io) Giveaway",
-      "description": "Easy as Pi is a tiny puzzle game about... pi, obviously. It's free on itch.io during the winter sale, down from $3.14 because of course it is. A short, silly one to add to the library.",
-      "category": "game",
-      "platforms": [
-        "PC",
-        "Itch.io"
-      ],
-      "currentPrice": "0",
-      "url": "https://www.gamerpower.com/easy-as-pi-itch-io-giveaway",
-      "imageUrl": "https://www.gamerpower.com/offers/1b/6b2e80da49f74.jpg",
-      "startsAt": "2026-12-23T09:42:34.000Z",
-      "endsAt": "2027-01-05T00:00:00.000Z",
-      "source": "GamerPower",
-      "sourceUrl": "https://www.gamerpower.com/easy-as-pi-itch-io-giveaway",
-      "fetchedAt": "2026-12-25T18:00:22.281Z"
-    },
-    "queuedAt": "2026-12-25T18:00:22.281Z",
-    "status": "sending"
-  },
-  {
     "key": "519d95e98632db31a0a8f599b0e31e387f9aa138b8d8ee35ef3f8d166a1a1041",
     "channelId": "free-games",
     "offer": {
