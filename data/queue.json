@@ -143,5 +143,54 @@
     },
     "queuedAt": "2026-12-28T00:00:25.601Z",
     "status": "queued"
+  },
+  {
+    "key": "9e74c9dbae3bb82b16217652312d793a608fcfa174d33093226e20d19798b84c",
+    "channelId": "free-games",
+    "offer": {
+      "id": "gamerpower:3924",
+      "title": "Mark of the Deep (Mobile) Giveaway",
+      "description": "Mark of the Deep is a hand-drawn isometric soulslike metroidvania, and the Mobile version is free on the Epic Games Store App right now. Claim it before January 7 and it's yours to keep on mobile.",
+      "category": "game",
+      "platforms": [
+        "Epic Games Store",
+        "iOS",
+        "Android"
+      ],
+      "currentPrice": "0",
+      "url": "https://www.gamerpower.com/mark-of-the-deep-mobile-epic-games-giveaway",
+      "imageUrl": "https://www.gamerpower.com/offers/1b/6b3683c6f3c55.jpg",
+      "startsAt": "2026-12-31T11:35:48.000Z",
+      "endsAt": "2027-01-07T00:00:00.000Z",
+      "source": "GamerPower",
+      "sourceUrl": "https://www.gamerpower.com/mark-of-the-deep-mobile-epic-games-giveaway",
+      "fetchedAt": "2026-12-31T18:00:47.253Z"
+    },
+    "queuedAt": "2026-12-31T18:00:47.253Z",
+    "status": "queued"
+  },
+  {
+    "key": "9db7cb514f0b2202a07581db24b9772d12cfc6bf1deaafdbe406bb9f6d915b94",
+    "channelId": "free-games",
+    "offer": {
+      "id": "gamerpower:3923",
+      "title": "PAYDAY 3 (Epic Games) Giveaway",
+      "description": "The heist is back on. PAYDAY 3 is free to keep on the Epic Games Store for a week, so grab your crew and claim it before January 7. Plan the job and pull off co-op robberies with up to three friends, just try not to trip the alarm on your way out.",
+      "category": "game",
+      "platforms": [
+        "PC",
+        "Epic Games Store"
+      ],
+      "currentPrice": "0",
+      "url": "https://www.gamerpower.com/payday-3-epic-games-giveaway",
+      "imageUrl": "https://www.gamerpower.com/offers/1b/6b367c9252a53.jpg",
+      "startsAt": "2026-12-31T11:06:14.000Z",
+      "endsAt": "2027-01-07T00:00:00.000Z",
+      "source": "GamerPower",
+      "sourceUrl": "https://www.gamerpower.com/payday-3-epic-games-giveaway",
+      "fetchedAt": "2026-12-31T18:00:47.253Z"
+    },
+    "queuedAt": "2026-12-31T18:00:47.253Z",
+    "status": "queued"
   }
 ]
