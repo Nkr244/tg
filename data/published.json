@@ -1758,5 +1758,30 @@
     },
     "messageId": 74,
     "sentAt": "2026-12-31T15:00:46.486Z"
+  },
+  {
+    "key": "9e74c9dbae3bb82b16217652312d793a608fcfa174d33093226e20d19798b84c",
+    "channelId": "free-games",
+    "offer": {
+      "id": "gamerpower:3924",
+      "title": "Mark of the Deep (Mobile) Giveaway",
+      "description": "Mark of the Deep is a hand-drawn isometric soulslike metroidvania, and the Mobile version is free on the Epic Games Store App right now. Claim it before January 7 and it's yours to keep on mobile.",
+      "category": "game",
+      "platforms": [
+        "Epic Games Store",
+        "iOS",
+        "Android"
+      ],
+      "currentPrice": "0",
+      "url": "https://www.gamerpower.com/mark-of-the-deep-mobile-epic-games-giveaway",
+      "imageUrl": "https://www.gamerpower.com/offers/1b/6b3683c6f3c55.jpg",
+      "startsAt": "2026-12-31T11:35:48.000Z",
+      "endsAt": "2027-01-07T00:00:00.000Z",
+      "source": "GamerPower",
+      "sourceUrl": "https://www.gamerpower.com/mark-of-the-deep-mobile-epic-games-giveaway",
+      "fetchedAt": "2026-12-31T18:00:47.253Z"
+    },
+    "messageId": 75,
+    "sentAt": "2026-12-31T18:00:52.669Z"
   }
 ]
