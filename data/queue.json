@@ -119,29 +119,5 @@
     },
     "queuedAt": "2026-12-25T18:00:22.281Z",
     "status": "uncertain"
-  },
-  {
-    "key": "2c846d5d1ec07aa64a49e8f74531562cc9fc48dc7124c6d2b39c323bb4fda92c",
-    "channelId": "free-games",
-    "offer": {
-      "id": "gamerpower:3919",
-      "title": "Two Skateboards Driving Simulator (Epic Games) Giveaway",
-      "description": "Two Skateboards Driving Simulator is free on the Epic Games Store right now. Yes, you drive two skateboards at once — a small little driving sim that's exactly as chaotic as it sounds. Claim it before January 10, 2027 and it's yours to keep.",
-      "category": "game",
-      "platforms": [
-        "PC",
-        "Epic Games Store"
-      ],
-      "currentPrice": "0",
-      "url": "https://www.gamerpower.com/two-skateboards-driving-simulator-epic-games-giveaway",
-      "imageUrl": "https://www.gamerpower.com/offers/1b/6b319c067c7f1.jpg",
-      "startsAt": "2026-12-27T18:24:52.000Z",
-      "endsAt": "2027-01-10T00:00:00.000Z",
-      "source": "GamerPower",
-      "sourceUrl": "https://www.gamerpower.com/two-skateboards-driving-simulator-epic-games-giveaway",
-      "fetchedAt": "2026-12-28T00:00:25.601Z"
-    },
-    "queuedAt": "2026-12-28T00:00:25.601Z",
-    "status": "sending"
   }
 ]
