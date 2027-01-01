@@ -1783,5 +1783,30 @@
     },
     "messageId": 75,
     "sentAt": "2026-12-31T18:00:52.669Z"
+  },
+  {
+    "key": "9db7cb514f0b2202a07581db24b9772d12cfc6bf1deaafdbe406bb9f6d915b94",
+    "channelId": "free-games",
+    "offer": {
+      "id": "gamerpower:3923",
+      "title": "PAYDAY 3 (Epic Games) Giveaway",
+      "description": "The heist is back on. PAYDAY 3 is free to keep on the Epic Games Store for a week, so grab your crew and claim it before January 7. Plan the job and pull off co-op robberies with up to three friends, just try not to trip the alarm on your way out.",
+      "category": "game",
+      "platforms": [
+        "PC",
+        "Epic Games Store"
+      ],
+      "currentPrice": "0",
+      "url": "https://www.gamerpower.com/payday-3-epic-games-giveaway",
+      "imageUrl": "https://www.gamerpower.com/offers/1b/6b367c9252a53.jpg",
+      "startsAt": "2026-12-31T11:06:14.000Z",
+      "endsAt": "2027-01-07T00:00:00.000Z",
+      "source": "GamerPower",
+      "sourceUrl": "https://www.gamerpower.com/payday-3-epic-games-giveaway",
+      "fetchedAt": "2026-12-31T18:00:47.253Z"
+    },
+    "messageId": 76,
+    "sentAt": "2027-01-01T06:00:24.661Z",
+    "shortsText": "Shorts: PAYDAY 3\nИсточник: https://www.gamerpower.com/payday-3-epic-games-giveaway\nПрямая ссылка: https://www.gamerpower.com/payday-3-epic-games-giveaway\nСрок по источнику: 2027-01-07; точное время проверьте на странице акции.\nПост: https://t.me/halyava_exe_hub/76\n\nПромпт для Gemini: Создай вертикальный ролик 9:16 длительностью около 10 секунд в стиле ретро-терминала Халява.exe. Используй только собственную пиксельную графику, фон #0B0E13, акценты #39FF88 и #FFCC00, текст #F5F5F5. Без чужого геймплея, логотипов игр, платной музыки и резких вспышек. Чёткий крупный текст для телефона. Не добавляй фактов, которых нет ниже.\n0–3 с: крупно «PAYDAY 3».\n3–7 с: «можно забрать бесплатно».\n7–10 с: «Ссылка в канале · Запусти халяву».\nРусская озвучка: «PAYDAY 3: можно забрать бесплатно. Ссылка — в Халява.exe.»\nЭкранный текст: «PAYDAY 3» / «можно забрать бесплатно» / «Халява.exe».\nЗаголовок: PAYDAY 3 — можно забрать бесплатно | Халява.exe\nОписание: можно забрать бесплатно. Условия и ссылка: https://t.me/halyava_exe_hub/76. Срок по источнику: 2027-01-07; точное время проверьте на странице акции.\n#ХаляваExe #Бесплатно #Игры #Программы"
   }
 ]
