@@ -49,29 +49,6 @@
     "status": "uncertain"
   },
   {
-    "key": "77e5210bd0a355c6e836ee34392d110a73dc720a82271125bdce494046cc8e2c",
-    "channelId": "free-games",
-    "offer": {
-      "id": "gamerpower:819",
-      "title": "Exit Limbo: Opening (IndieGala) Giveaway",
-      "description": "Score Exit Limbo: Opening for free via IndieGala! Exit Limbo: Opening is a retro side-scrolling beat ’em up with great graphics! Check it out!",
-      "category": "game",
-      "platforms": [
-        "PC",
-        "DRM-Free"
-      ],
-      "currentPrice": "0",
-      "url": "https://www.gamerpower.com/exit-limbo-opening-pc",
-      "imageUrl": "https://www.gamerpower.com/offers/1b/6079878af2b57.jpg",
-      "startsAt": "2026-12-25T08:36:43.000Z",
-      "source": "GamerPower",
-      "sourceUrl": "https://www.gamerpower.com/exit-limbo-opening-pc",
-      "fetchedAt": "2026-12-25T15:00:25.841Z"
-    },
-    "queuedAt": "2026-12-25T15:00:25.841Z",
-    "status": "sending"
-  },
-  {
     "key": "ab9fc3384012a8b51bafeff21753d6261b7e3eaef0be713120cfcdaa24ac1be4",
     "channelId": "free-games",
     "offer": {
